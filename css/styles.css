@@ -717,3 +717,10 @@ body.v2-mode .hero-name span {
   .contact-link .cl-label, .contact-link .cl-val { color: var(--text) !important; }
   .contact-link[style*="opacity"] { opacity: 1 !important; pointer-events: auto !important; }
 }
+
+/* CVs por perfil */
+.cv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;margin-top:1.5rem}
+.cv-card{border:1px solid var(--border);border-radius:12px;padding:1.4rem;display:flex;flex-direction:column;gap:.6rem}
+.cv-card h3{margin:0}.cv-card p{margin:0;opacity:.75;flex:1}
+.cv-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.6rem}
+.cv-actions .btn-primary,.cv-actions .btn-version{padding:.55rem 1rem;font-size:.9rem;text-decoration:none}

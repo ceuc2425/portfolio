@@ -1,23 +1,23 @@
 {
   "profile": {
     "name": "Carlos Urzola",
-    "title_es": "Technical Product Manager · AI Solutions Architect",
-    "title_en": "Technical Product Manager · AI Solutions Architect",
+    "title_es": "Consultor Funcional & Technical Product Manager · Arquitectura de Software",
+    "title_en": "Functional Consultant & Technical Product Manager · Software Architecture",
     "email": "carlosxcrew@gmail.com",
     "phone": "+34 631-613-983",
     "web": "https://carlos-urzola.netlify.app/",
     "linkedin": "linkedin.com/in/carlos-urzola-eu",
     "location": "Alicante, España · Disponible remoto",
-    "bio_es": "Tengo más de 10 años de experiencia en consultoría funcional y análisis de procesos. Ahora me centro en el diseño de productos digitales y la arquitectura de software asistida por IA. Me especializo en montar sistemas Multi-tenant y asegurar que la infraestructura sea robusta mediante principios de Idempotencia y Concurrencia avanzada.",
-    "bio_es2": "Lidero el desarrollo de la Fábrica PiraroSoft, donde aplico una metodología de desarrollo atómico y orquestación de agentes de IA para optimizar todo el ciclo de vida del software, desde el discovery hasta el despliegue final.",
-    "bio_es3": "Mi objetivo es simple: que la tecnología esté al servicio del negocio. Diseño arquitecturas donde la IA no sustituye el criterio técnico, sino que lo amplifica para entregar valor real y escalable.",
-    "philosophy": "No delego el criterio, delego la ejecución. Uso la IA para acelerar la implementación, pero mantengo el control total sobre la arquitectura, la calidad y las decisiones de negocio.",
+    "bio_es": "Más de 10 años de experiencia en consultoría funcional, análisis de requisitos y gestión de producto en sectores como inmobiliaria, nómina, ERP y hostelería, en Colombia y España. Actualmente oriento mi carrera hacia el Product Management técnico: traducir necesidades reales de negocio en requisitos y arquitecturas de software concretas.",
+    "bio_es2": "Como proyecto personal, diseño y desarrollo PiraroSoft, una plataforma de gestión donde aplico principios de arquitectura como multi-tenancy, idempotencia y una metodología de desarrollo por fases. Uso herramientas de IA para acelerar la implementación, pero las decisiones de arquitectura y de producto las tomo yo.",
+    "bio_es3": "Mi objetivo es que la tecnología esté al servicio del negocio: entender bien el problema antes de diseñar la solución, y construir pensando en la calidad y la escalabilidad reales del producto.",
+    "philosophy": "Antes de escribir código, entiendo el negocio y diseño la arquitectura. La IA es una herramienta que acelera la implementación, no un sustituto de las decisiones técnicas.",
     "how_i_work": [
       "Primero entiendo el negocio, luego diseño la solución.",
-      "La documentación es mi base antes de escribir cualquier línea de código.",
-      "Construyo pensando en la evolución futura del producto.",
-      "Uso la IA como un acelerador, nunca como sustituto del criterio técnico.",
-      "Valido cada entrega contra requisitos reales y criterios de calidad estrictos."
+      "El análisis de requisitos y la documentación son la base antes de escribir código.",
+      "Diseño pensando en la evolución futura del producto: arquitectura escalable y mantenible.",
+      "Uso herramientas de IA como acelerador de desarrollo, siempre bajo revisión técnica propia.",
+      "Valido cada entrega contra requisitos reales y criterios de calidad."
     ],
     "hobbies": ["Diseñar", "Crear cosas nuevas", "Leer", "Juegos de estrategia"],
     "personal_info": {
@@ -45,32 +45,9 @@
     { "step": "03", "title": "Requisitos", "desc": "Traducción de la idea en especificaciones funcionales y técnicas detalladas." },
     { "step": "04", "title": "Arquitectura", "desc": "Diseño del sistema, elección del stack tecnológico y modelado de datos." },
     { "step": "05", "title": "Roadmap", "desc": "Planificación de entregables, priorización de funcionalidades y definición de hitos." },
-    { "step": "06", "title": "Orquestación IA", "desc": "Configuración de agentes especializados, definición de contexto y reglas de ejecución." },
-    { "step": "07", "title": "Desarrollo", "desc": "Implementación asistida por IA bajo supervisión técnica y validación constante." },
-    { "step": "08", "title": "QA", "desc": "Pruebas integrales, auditoría de código y verificación contra los requisitos originales." },
-    { "step": "09", "title": "Despliegue", "desc": "Puesta en producción, monitoreo y ciclo de iteración continua." }
-  ],
-
-  "ai_journey": [
-    {
-      "phase": "01",
-      "period": "2022 – 2023",
-      "title": "Adopción",
-      "desc_es": "Descubrimiento de herramientas de IA aplicadas a desarrollo (editor + terminal). Automatización de tareas puntuales y generación de código asistido."
-    },
-    {
-      "phase": "02",
-      "period": "2023 – 2025",
-      "title": "Orquestación",
-      "desc_es": "Diseño de un framework propio (Agent Template) para estandarizar el abordaje de proyectos: negocio, arquitectura, tareas y auditoría."
-    },
-    {
-      "phase": "03",
-      "period": "2025 – Actualidad",
-      "title": "Producción",
-      "desc_es": "Implementación de la 'Fábrica de Agentes'. Especialización en la gestión de memoria por estados y eventos para optimizar la ventana de contexto.",
-      "quote": "Diseño sistemas donde la IA no sustituye el criterio humano; lo amplifica mediante contexto estructurado, memoria y procesos repetibles."
-    }
+    { "step": "06", "title": "Desarrollo", "desc": "Implementación del producto, apoyada en herramientas de IA para tareas repetitivas y siempre bajo revisión técnica propia." },
+    { "step": "07", "title": "QA", "desc": "Pruebas integrales, auditoría de código y verificación contra los requisitos originales." },
+    { "step": "08", "title": "Despliegue", "desc": "Puesta en producción, monitoreo y ciclo de iteración continua." }
   ],
 
   "stack": [
@@ -92,11 +69,11 @@
       "category": "Backend",
       "color": "#34d399",
       "items": [
-        { "name": "Java 25", "learning": false },
+        { "name": "Java", "learning": false },
         { "name": "Node.js", "learning": false },
         { "name": "C#", "learning": false },
         { "name": "PHP", "learning": false },
-        { "name": "Python", "learning": false },
+        { "name": "Python", "learning": true },
         { "name": "Dart", "learning": false },
         { "name": "Redis", "learning": false }
       ]
@@ -105,7 +82,7 @@
       "category": "Frameworks & ORMs",
       "color": "#34d399",
       "items": [
-        { "name": "Spring Boot 4", "learning": false },
+        { "name": "Spring Boot", "learning": false },
         { "name": "Hibernate", "learning": false },
         { "name": "Prisma", "learning": false },
         { "name": "Express", "learning": false },
@@ -133,7 +110,7 @@
         { "name": "Dio", "learning": false },
         { "name": "Vue 3", "learning": false },
         { "name": "TypeScript", "learning": false },
-        { "name": "React", "learning": false },
+        { "name": "React", "learning": true },
         { "name": "Tailwind CSS", "learning": false },
         { "name": "JS Vanilla", "learning": false },
         { "name": "Vite", "learning": false },
@@ -163,17 +140,6 @@
       ]
     },
     {
-      "category": "AI Engineering",
-      "color": "#22d3ee",
-      "items": [
-        { "name": "Agent Orchestration", "learning": false },
-        { "name": "RAG", "learning": false },
-        { "name": "MCP", "learning": false },
-        { "name": "Prompt Engineering", "learning": false },
-        { "name": "LLM Workflow Design", "learning": false }
-      ]
-    },
-    {
       "category": "Toolstack",
       "color": "#f9a8d4",
       "items": [
@@ -185,7 +151,8 @@
         { "name": "Postman", "learning": false },
         { "name": "Draw.io", "learning": false },
         { "name": "Notion", "learning": false },
-        { "name": "Jira", "learning": false }
+        { "name": "Jira", "learning": false },
+        { "name": "IA aplicada al desarrollo (asistentes de código)", "learning": false }
       ]
     }
   ],
@@ -196,139 +163,139 @@
       "company": "Viva Spain",
       "sector_es": "Inmobiliaria & Construcción",
       "sector_en": "Real Estate & Construction",
-      "role_es": "Technical Product Owner (Internal CRM)",
-      "role_en": "Technical Product Owner (Internal CRM)",
+      "role_es": "Consultor de Ventas e Informático",
+      "role_en": "Sales & IT Consultant",
       "period": "03/2019 – 04/2022",
       "duration_es": "38 meses",
       "duration_en": "38 months",
-      "desc_es": "Lideré la definición de requisitos funcionales junto al negocio y la priorización de funcionalidades del CRM interno. Diseñé procesos comerciales, coordiné la comunicación entre stakeholders y desarrollo, y validé funcionalmente los entregables asegurando la alineación con los objetivos estratégicos.",
-      "desc_en": "Led the definition of functional requirements with the business and prioritized CRM internal features. Designed commercial processes, coordinated communication between stakeholders and development, and functionally validated deliverables to ensure alignment with strategic goals.",
-      "tags": ["Product Ownership", "CRM", "Análisis Funcional", "Node.js", "MySQL", "MongoDB"]
+      "desc_es": "Diseño y desarrollo del CRM interno de la empresa. Gestión de contratos, alquileres y presupuestos de reforma, además de captación y cierre de ventas.",
+      "desc_en": "Designed and developed the company's internal CRM. Managed contracts, rentals and renovation budgets, alongside sales prospecting and closing.",
+      "tags": ["CRM", "Node.js", "MySQL", "MongoDB", "Gestión de Ventas"]
     },
     {
       "id": "solmar",
       "company": "Solmar International",
       "sector_es": "Inmobiliaria & Construcción",
       "sector_en": "Real Estate & Construction",
-      "role_es": "Digital Product Lead",
-      "role_en": "Digital Product Lead",
+      "role_es": "Director de Publicidad y Consultor de Ventas",
+      "role_en": "Advertising Director & Sales Consultant",
       "period": "02/2018 – 02/2019",
       "duration_es": "12 meses",
       "duration_en": "12 months",
-      "desc_es": "Gestión estratégica del ecosistema digital y CRM. Definición de la imagen corporativa y optimización de los procesos de preventa y postventa para mejorar la conversión de leads.",
-      "desc_en": "Strategic management of the digital ecosystem and CRM. Defined corporate image and optimized pre/post-sale processes to improve lead conversion.",
-      "tags": ["Product Management", "CRM", "Marketing Digital", "Diseño de Procesos"]
+      "desc_es": "Gestión de la web y el CRM, imagen corporativa, captación de propiedades y trámites de preventa y postventa.",
+      "desc_en": "Managed the website and CRM, corporate image, property acquisition, and pre/post-sale procedures.",
+      "tags": ["CRM", "Marketing", "Diseño Gráfico", "Gestión BD"]
     },
     {
       "id": "nexo",
       "company": "Nexo Consulting SL",
       "sector_es": "Inmobiliaria & Construcción",
       "sector_en": "Real Estate & Construction",
-      "role_es": "IT Consultant",
-      "role_en": "IT Consultant",
+      "role_es": "Informático Consultor de Ventas",
+      "role_en": "IT & Sales Consultant",
       "period": "11/2017 – 02/2018",
       "duration_es": "3 meses",
       "duration_en": "3 months",
-      "desc_es": "Administración de CRM y optimización de la exportación de datos XML a portales inmobiliarios, asegurando la integridad y visibilidad de la cartera de propiedades.",
-      "desc_en": "CRM administration and optimization of XML data export to real estate portals, ensuring the integrity and visibility of the property portfolio.",
-      "tags": ["CRM", "XML", "Gestión de Datos", "IT Consulting"]
+      "desc_es": "Mantenimiento web y CRM, y exportación de datos XML a portales inmobiliarios.",
+      "desc_en": "Website and CRM maintenance, and XML data export to real estate portals.",
+      "tags": ["CRM", "XML", "Gestión BD"]
     },
     {
       "id": "masian",
       "company": "Prensas y Revistas Masian",
       "sector_es": "Papelería y Juguetería",
       "sector_en": "Stationery & Toys",
-      "role_es": "Digital Strategy Consultant",
-      "role_en": "Digital Strategy Consultant",
+      "role_es": "Informático Consultor de Ventas",
+      "role_en": "IT & Sales Consultant",
       "period": "11/2016 – 11/2017",
       "duration_es": "12 meses",
       "duration_en": "12 months",
-      "desc_es": "Implementación de estrategias de marketing digital y SEO para aumentar la visibilidad orgánica. Desarrollo de interfaces web orientadas a la conversión.",
-      "desc_en": "Implementation of digital marketing and SEO strategies to increase organic visibility. Development of conversion-oriented web interfaces.",
-      "tags": ["SEO", "Digital Strategy", "WordPress", "Frontend"]
+      "desc_es": "Desarrollo de webs estáticas y dinámicas, gestión de WordPress, marketing digital y posicionamiento SEO.",
+      "desc_en": "Development of static and dynamic websites, WordPress management, digital marketing, and SEO.",
+      "tags": ["HTML5", "CSS3", "WordPress", "SEO"]
     },
     {
       "id": "dinamics",
       "company": "Dinamics IT — Microsoft Dynamics",
       "sector_es": "Outsourcing & Desarrollo de Software",
       "sector_en": "Outsourcing & Software Development",
-      "role_es": "Functional Consultant",
+      "role_es": "Consultor Funcional",
       "role_en": "Functional Consultant",
       "period": "12/2015 – 06/2016",
       "duration_es": "6 meses",
       "duration_en": "6 months",
-      "desc_es": "Implementación y soporte de software de nómina. Levantamiento de requerimientos críticos y análisis de procesos de negocio en visitas directas a clientes.",
-      "desc_en": "Payroll software implementation and support. Gathering critical requirements and business process analysis during client visits.",
-      "tags": ["MS Dynamics", "Análisis Funcional", "ERP", "Nómina"]
+      "desc_es": "Implementación y soporte del software de nómina. Levantamiento de requerimientos y visitas a clientes.",
+      "desc_en": "Payroll software implementation and support. Requirements gathering and client visits.",
+      "tags": ["MS Dynamics", "C#", "ERP", "Nómina"]
     },
     {
       "id": "cenet",
       "company": "CENET SA",
       "sector_es": "Desarrollo de Software & Data Center",
       "sector_en": "Software Development & Data Center",
-      "role_es": "Functional Analyst",
+      "role_es": "Analista Funcional",
       "role_en": "Functional Analyst",
       "period": "05/2015 – 11/2015",
       "duration_es": "6 meses",
       "duration_en": "6 months",
-      "desc_es": "Análisis funcional para sistemas de facturación electrónica y nómina a gran escala (+20,000 empleados). Diseño de casos de uso, prototipado UX/UI y documentación bajo norma ISO.",
-      "desc_en": "Functional analysis for large-scale e-invoicing and payroll systems (20,000+ employees). Design of use cases, UX/UI prototyping, and ISO documentation.",
-      "tags": ["Análisis Funcional", "UX/UI", "UML", "ISO", "Gestión de Datos"]
+      "desc_es": "Gestión de bases de datos SQL/MySQL, documentación bajo norma ISO, diseño UX/UI y análisis funcional de facturación electrónica y nómina, dando soporte a más de 20.000 empleados.",
+      "desc_en": "SQL/MySQL database management, ISO-standard documentation, UX/UI design, and functional analysis of e-invoicing and payroll, supporting 20,000+ employees.",
+      "tags": ["SQL", "MySQL", "UX/UI", "UML", "ISO"]
     },
     {
       "id": "systems",
       "company": "Systems LTDA",
       "sector_es": "Outsourcing Nómina & Desarrollo de Software",
       "sector_en": "Payroll Outsourcing & Software Development",
-      "role_es": "Functional Consultant",
+      "role_es": "Consultor Funcional",
       "role_en": "Functional Consultant",
       "period": "10/2013 – 11/2014",
       "duration_es": "12 meses",
       "duration_en": "12 months",
-      "desc_es": "Soporte e implementación de software de nómina. Detección de bugs críticos y traducción de necesidades del usuario final en mejoras funcionales del producto.",
-      "desc_en": "Payroll software support and implementation. Detection of critical bugs and translation of end-user needs into functional product improvements.",
-      "tags": ["Consultoría", "Soporte Técnico", "Análisis de Requisitos"]
+      "desc_es": "Soporte del software de nómina, implementación en clientes y detección de bugs, dando soporte a más de 1.000 empleados.",
+      "desc_en": "Payroll software support, client implementation, and bug detection, supporting 1,000+ employees.",
+      "tags": ["SQL", "Soporte Técnico", "Nómina"]
     },
     {
       "id": "pizza1969",
       "company": "Pizza 1969",
       "sector_es": "Hostelería",
       "sector_en": "Hospitality",
-      "role_es": "HR & Operations Coordinator",
-      "role_en": "HR & Operations Coordinator",
+      "role_es": "Coordinador de RRHH y Nómina",
+      "role_en": "HR & Payroll Coordinator",
       "period": "04/2013 – 10/2013",
       "duration_es": "6 meses",
       "duration_en": "6 months",
-      "desc_es": "Coordinación de RRHH y nómina. Logro principal: Diseño e implementación de un reglamento interno que optimizó la organización operativa en un 100%.",
-      "desc_en": "HR and payroll coordination. Main achievement: Design and implementation of internal regulations that optimized operational organization by 100%.",
-      "tags": ["Operaciones", "RRHH", "Optimización de Procesos"]
+      "desc_es": "Selección y contratación de personal, gestión de nómina por centros de costo y redacción del reglamento interno.",
+      "desc_en": "Personnel selection and hiring, cost-center payroll management, and drafting internal regulations.",
+      "tags": ["RRHH", "Nómina", "Gestión de Personal"]
     },
     {
       "id": "efectividad",
       "company": "Efectividad Humana",
       "sector_es": "Outsourcing de Nómina & RRHH",
       "sector_en": "Payroll & HR Outsourcing",
-      "role_es": "Payroll Analyst",
+      "role_es": "Analista de Nómina",
       "role_en": "Payroll Analyst",
       "period": "01/2013 – 04/2013",
       "duration_es": "3 meses",
       "duration_en": "3 months",
-      "desc_es": "Análisis de nómina y parafiscales para empresas de más de 1,500 empleados. Gestión de impuestos y retenciones siguiendo normativas legales estrictas.",
-      "desc_en": "Payroll and parafiscal analysis for companies with 1,500+ employees. Management of taxes and withholdings following strict legal regulations.",
-      "tags": ["Análisis de Datos", "Nómina", "Cumplimiento Legal"]
+      "desc_es": "Nómina y parafiscales para empresas de más de 1.500 empleados, gestionando impuestos y retenciones.",
+      "desc_en": "Payroll and parafiscal management for companies with 1,500+ employees, handling taxes and withholdings.",
+      "tags": ["Nómina", "Parafiscales", "Gestión BD"]
     }
   ],
 
   "projects": [
     {
       "id": "pirarosoft",
-      "title": "PiraroSoft Software Delivery Platform",
-      "problem": "La falta de estandarización y pérdida de contexto en el desarrollo asistido por IA generan ineficiencias y errores recurrentes.",
-      "goal": "Construir un ecosistema de producción de software donde la IA sea un acelerador predecible y el contexto sea persistente.",
-      "solution": "Un ecosistema de orquestación de agentes especializados que automatizan el ciclo completo desde la visión hasta el despliegue.",
-      "architecture": "Arquitectura Multi-tenant con sistema de memoria basado en estados y eventos con checkpoints periódicos para recuperación de contexto.",
-      "stack": ["AI Workflow Orchestration", "Multi-tenancy", "SaaS", "Spring Boot", "Docker", "Product Management"],
-      "my_role": "Fundador · Product Architect",
+      "title": "PiraroSoft — Plataforma de Gestión (proyecto personal)",
+      "problem": "La falta de estandarización en proyectos de software personales genera pérdida de contexto, retrabajo y decisiones de arquitectura inconsistentes.",
+      "goal": "Construir, como proyecto personal, una plataforma de gestión bien arquitecturada de principio a fin: desde el análisis de requisitos hasta el despliegue.",
+      "solution": "Diseño y desarrollo de la plataforma siguiendo una metodología propia por fases (requisitos → arquitectura → tareas → QA), usando herramientas de IA como apoyo en la implementación bajo mi dirección técnica.",
+      "architecture": "Arquitectura multi-tenant con gestión de estado y eventos, pensada para idempotencia y recuperación ante fallos.",
+      "stack": ["Spring Boot", "Docker", "Multi-tenancy", "PostgreSQL", "Arquitectura de Software"],
+      "my_role": "Desarrollador · Diseño de Arquitectura",
       "status": "wip",
       "github": "",
       "demo": "",
@@ -344,29 +311,13 @@
       "solution": "Arquitectura modular con backend robusto y frontend performante, centrada en la seguridad de transacciones.",
       "architecture": "Arquitectura basada en Idempotencia y Concurrencia avanzada, utilizando Spring Boot, PostgreSQL optimizada y Redis para caché.",
       "stack": ["Solution Architecture", "Idempotency", "Spring Boot", "PostgreSQL", "Redis", "Docker"],
-      "my_role": "Product Architect",
+      "my_role": "Desarrollador · Diseño de Arquitectura",
       "status": "wip",
       "github": "",
       "demo": "",
       "doc": "",
       "icon": "wallet",
       "icon_bg": "rgba(52,211,153,0.12)"
-    },
-    {
-      "id": "agent-template",
-      "title": "Agent Template Framework",
-      "problem": "Inconsistencia en la calidad de los entregables de la IA al no disponer de un contexto estructurado.",
-      "goal": "Estandarizar la interacción con LLMs para obtener resultados de grado profesional sin iteraciones infinitas.",
-      "solution": "Framework de estandarización que obliga al agente a seguir un flujo: Negocio $\rightarrow$ Arquitectura $\rightarrow$ Tareas $\rightarrow$ QA.",
-      "architecture": "Estructura de directorios viva (business/, context/, tasks/) que sirve como fuente de verdad para el LLM.",
-      "stack": ["AI-Assisted Software Engineering", "Context Engineering", "MCP", "System Architecture"],
-      "my_role": "Creador del Método",
-      "status": "wip",
-      "github": "",
-      "demo": "",
-      "doc": "",
-      "icon": "layers",
-      "icon_bg": "rgba(167,139,250,0.12)"
     }
   ],
 

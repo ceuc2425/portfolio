@@ -78,7 +78,7 @@ function renderHero(p) {
     <div class="hero-left">
       <div class="hero-profile-container">
         <div class="hero-photo">
-          <img src="https://images.pexels.com/photos/2102416/pexels-photo-2102416.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Carlos Urzola" id="profile-photo">
+          <img src="img/foto-perfil.jpg" alt="Carlos Urzola" id="profile-photo">
         </div>
       </div>
       ${p.available_for_internship ? `
