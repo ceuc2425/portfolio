@@ -289,35 +289,96 @@
   "projects": [
     {
       "id": "pirarosoft",
-      "title": "PiraroSoft — Plataforma de Gestión (proyecto personal)",
-      "problem": "La falta de estandarización en proyectos de software personales genera pérdida de contexto, retrabajo y decisiones de arquitectura inconsistentes.",
-      "goal": "Construir, como proyecto personal, una plataforma de gestión bien arquitecturada de principio a fin: desde el análisis de requisitos hasta el despliegue.",
-      "solution": "Diseño y desarrollo de la plataforma siguiendo una metodología propia por fases (requisitos → arquitectura → tareas → QA), usando herramientas de IA como apoyo en la implementación bajo mi dirección técnica.",
-      "architecture": "Arquitectura multi-tenant con gestión de estado y eventos, pensada para idempotencia y recuperación ante fallos.",
-      "stack": ["Spring Boot", "Docker", "Multi-tenancy", "PostgreSQL", "Arquitectura de Software"],
+      "title": "PiraroSoft",
+      "summary": "CRM inmobiliario para agencias (InmoIAX) y su portal público (RealtyX).",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Flutter",
+        "PostgreSQL"
+      ],
       "my_role": "Desarrollador · Diseño de Arquitectura",
       "status": "wip",
       "github": "",
       "demo": "",
       "doc": "",
-      "icon": "package",
-      "icon_bg": "rgba(138,106,47,0.12)"
+      "media": "",
+      "icon": "building-2",
+      "icon_bg": "rgba(37,99,235,0.12)"
+    },
+    {
+      "id": "adx",
+      "title": "Digital ADX",
+      "summary": "Portales de inmuebles, clasificados y alquiler: HousyX, SerchyX y RentyX.",
+      "stack": [
+        "Spring Boot",
+        "Next.js",
+        "PostgreSQL"
+      ],
+      "my_role": "Desarrollador · Diseño de Arquitectura",
+      "status": "wip",
+      "github": "",
+      "demo": "",
+      "doc": "",
+      "media": "",
+      "icon": "globe",
+      "icon_bg": "rgba(37,99,235,0.12)"
+    },
+    {
+      "id": "plataforma",
+      "title": "Plataforma de servicios",
+      "summary": "Servicios compartidos por los productos: acceso, pagos, planes, comunicaciones, soporte e importación.",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "PostgreSQL",
+        "Docker"
+      ],
+      "my_role": "Desarrollador · Diseño de Arquitectura",
+      "status": "wip",
+      "github": "",
+      "demo": "",
+      "doc": "",
+      "media": "",
+      "icon": "layers",
+      "icon_bg": "rgba(37,99,235,0.12)"
+    },
+    {
+      "id": "ia-mcp",
+      "title": "IA y MCP",
+      "summary": "Motor de IA reutilizable y servidor MCP para integrar aplicaciones con agentes.",
+      "stack": [
+        "AI Engine",
+        "MCP",
+        "Node.js"
+      ],
+      "my_role": "Desarrollador · Diseño de Arquitectura",
+      "status": "wip",
+      "github": "",
+      "demo": "",
+      "doc": "",
+      "media": "",
+      "icon": "bot",
+      "icon_bg": "rgba(37,99,235,0.12)"
     },
     {
       "id": "wallet-platform",
       "title": "Wallet & Token Platform",
-      "problem": "Necesidad de una plataforma de economía digital segura, modular y altamente escalable.",
-      "goal": "Crear una infraestructura financiera digital robusta capaz de manejar activos con total integridad.",
-      "solution": "Arquitectura modular con backend robusto y frontend performante, centrada en la seguridad de transacciones.",
-      "architecture": "Arquitectura basada en Idempotencia y Concurrencia avanzada, utilizando Spring Boot, PostgreSQL optimizada y Redis para caché.",
-      "stack": ["Solution Architecture", "Idempotency", "Spring Boot", "PostgreSQL", "Redis", "Docker"],
+      "summary": "Créditos y saldos digitales, con foco en idempotencia y concurrencia.",
+      "stack": [
+        "Spring Boot",
+        "PostgreSQL",
+        "Redis",
+        "Docker"
+      ],
       "my_role": "Desarrollador · Diseño de Arquitectura",
       "status": "wip",
       "github": "",
       "demo": "",
       "doc": "",
+      "media": "",
       "icon": "wallet",
-      "icon_bg": "rgba(52,211,153,0.12)"
+      "icon_bg": "rgba(37,99,235,0.12)"
     }
   ],
 

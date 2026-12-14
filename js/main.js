@@ -280,24 +280,14 @@ function renderPortfolio(projects) {
             ${p.doc    ? `<a href="${p.doc}"    target="_blank" title="Docs"><i data-lucide="file-text"></i></a>` : ''}
           </div>
         </div>
+        ${p.media ? `<video class="project-media" src="${p.media}" autoplay muted loop playsinline></video>` : ''}
         <div class="project-title">${p.title}</div>
+        ${p.summary ? `<div class="project-detail"><div class="detail-text">${p.summary}</div></div>` : ''}
         
-        <div class="project-detail">
-          <div class="detail-label">Problema</div>
-          <div class="detail-text">${p.problem}</div>
-        </div>
-        <div class="project-detail">
-          <div class="detail-label">Objetivo</div>
-          <div class="detail-text">${p.goal}</div>
-        </div>
-        <div class="project-detail">
-          <div class="detail-label">Solución</div>
-          <div class="detail-text">${p.solution}</div>
-        </div>
-        <div class="project-detail">
-          <div class="detail-label">Arquitectura</div>
-          <div class="detail-text">${p.architecture}</div>
-        </div>
+        ${p.problem ? `<div class="project-detail"><div class="detail-label">Problema</div><div class="detail-text">${p.problem}</div></div>` : ''}
+        ${p.goal ? `<div class="project-detail"><div class="detail-label">Objetivo</div><div class="detail-text">${p.goal}</div></div>` : ''}
+        ${p.solution ? `<div class="project-detail"><div class="detail-label">Solución</div><div class="detail-text">${p.solution}</div></div>` : ''}
+        ${p.architecture ? `<div class="project-detail"><div class="detail-label">Arquitectura</div><div class="detail-text">${p.architecture}</div></div>` : ''}
         <div class="project-detail">
           <div class="detail-label">Tecnologías</div>
           <div class="detail-text">${p.stack.join(' · ')}</div>
@@ -358,7 +348,7 @@ function initPdfDownload(data) {
     
     document.getElementById('pdf-experience').innerHTML = data.experience.map(e => `
       <div style="margin-bottom: 12px;">
-        <div style="display: flex; justify-content: space-between; font-weight: bold; color: #161618;">
+        <div style="display: flex; justify-content: space-between; font-weight: bold; color: #18181b;">
           <span>${e.role_es} - ${e.company}</span>
           <span style="font-weight: normal; color: #666;">${e.period}</span>
         </div>
