@@ -76,11 +76,6 @@ function renderHero(p) {
 
   document.getElementById('hero').innerHTML = `
     <div class="hero-left">
-      <div class="hero-profile-container">
-        <div class="hero-photo">
-          <img src="img/foto-perfil.jpg" alt="Carlos Urzola" id="profile-photo">
-        </div>
-      </div>
       ${p.available_for_internship ? `
       <div class="hero-tag"><span class="dot"></span>
         Disponible para prácticas DAM · Open to internship
@@ -93,15 +88,22 @@ function renderHero(p) {
         <a class="btn-version cv-download-btn" href="#" download style="text-decoration: none; display: inline-flex; align-items: center;">↓ Descargar CV</a>
         <a class="btn-outline" href="#portfolio">Ver proyectos →</a>
       </div>
-
-    </div>
-    <div class="hero-right">
+      <div class="hero-stats">
       ${stats}
       ${p.available_for_internship ? `
       <div class="available-badge">
         <div class="label">🎓 Prácticas DAM</div>
         <div class="value">Disponible · Alicante / Remoto</div>
       </div>` : ''}
+      </div>
+
+    </div>
+    <div class="hero-right">
+      <div class="hero-profile-container">
+        <div class="hero-photo">
+          <img src="img/foto-perfil.jpg" alt="Carlos Urzola" id="profile-photo">
+        </div>
+      </div>
     </div>`;
 }
 
@@ -356,7 +358,7 @@ function initPdfDownload(data) {
     
     document.getElementById('pdf-experience').innerHTML = data.experience.map(e => `
       <div style="margin-bottom: 12px;">
-        <div style="display: flex; justify-content: space-between; font-weight: bold; color: #1A2E44;">
+        <div style="display: flex; justify-content: space-between; font-weight: bold; color: #161618;">
           <span>${e.role_es} - ${e.company}</span>
           <span style="font-weight: normal; color: #666;">${e.period}</span>
         </div>
