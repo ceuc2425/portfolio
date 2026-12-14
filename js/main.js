@@ -55,6 +55,8 @@ fetch('data/data.json')
     initActiveNav();
     
     safeRender(initPdfDownload, data);
+    safeRender(initSliders);
+    safeRender(initVideoModal);
     
     // Final icon pass to ensure all new elements have icons
     if (window.lucide) {
@@ -280,7 +282,7 @@ function renderPortfolio(projects) {
             ${p.doc    ? `<a href="${p.doc}"    target="_blank" title="Docs"><i data-lucide="file-text"></i></a>` : ''}
           </div>
         </div>
-        ${p.media ? `<video class="project-media" src="${p.media}" autoplay muted loop playsinline preload="metadata" aria-label="Demostración de ${p.title}"></video>` : ''}
+        ${p.media ? `<button type="button" class="video-btn" aria-label="Ver en grande el vídeo de ${p.title}"><video class="project-media" src="${p.media}" autoplay muted loop playsinline preload="metadata"></video></button>` : ''}
         <div class="project-title">${p.title}</div>
         ${p.summary ? `<div class="project-detail"><div class="detail-text">${p.summary}</div></div>` : ''}
         
@@ -402,4 +404,49 @@ function initActiveNav() {
     sections.forEach(s => { if(window.scrollY >= s.offsetTop - 100) current = s.id; });
     links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#'+current));
   }, { passive:true });
+}
+// ── CARRUSELES ────────────────────────────────────────────────
+function initSliders() {
+  ['stack-container', 'methodology-grid'].forEach(id => {
+    const track = document.getElementById(id);
+    if (!track) return;
+    track.classList.add('slider');
+    const nav = document.createElement('div');
+    nav.className = 'slider-nav';
+    [['‹', -1, 'Anterior'], ['›', 1, 'Siguiente']].forEach(([txt, dir, label]) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = txt;
+      b.setAttribute('aria-label', label);
+      b.onclick = () => track.scrollBy({ left: dir * (track.firstElementChild.offsetWidth + 16), behavior: 'smooth' });
+      nav.appendChild(b);
+    });
+    track.before(nav);
+    // las tarjetas fuera de la vista no deben quedarse transparentes
+    track.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+  });
+}
+
+// ── VÍDEO EN GRANDE ───────────────────────────────────────────
+function initVideoModal() {
+  const modal = document.createElement('dialog');
+  modal.id = 'video-modal';
+  modal.innerHTML = '<div class="modal-bar"><span></span><button type="button">Cerrar ✕</button></div><video controls loop muted playsinline></video>';
+  document.body.appendChild(modal);
+  const video = modal.querySelector('video');
+  modal.querySelector('button').onclick = () => modal.close();
+  modal.addEventListener('click', e => { if (e.target === modal) modal.close(); });
+  modal.addEventListener('close', () => video.pause());
+  document.querySelectorAll('.project-card').forEach(card => {
+    const src = card.querySelector('.project-media');
+    if (!src) return;
+    card.classList.add('has-media');
+    card.addEventListener('click', e => {
+      if (e.target.closest('a')) return;
+      modal.querySelector('span').textContent = card.querySelector('.project-title').textContent;
+      video.src = src.getAttribute('src');
+      modal.showModal();
+      video.play();
+    });
+  });
 }
