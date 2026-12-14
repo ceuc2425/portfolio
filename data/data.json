@@ -19,12 +19,23 @@
       "Uso herramientas de IA como acelerador de desarrollo, siempre bajo revisión técnica propia.",
       "Valido cada entrega contra requisitos reales y criterios de calidad."
     ],
-    "hobbies": ["Diseñar", "Crear cosas nuevas", "Leer", "Juegos de estrategia"],
+    "hobbies": [
+      "Diseñar",
+      "Crear cosas nuevas",
+      "Leer",
+      "Juegos de estrategia"
+    ],
     "personal_info": {
       "residence_permit": "En trámite / Disponible",
       "languages": [
-        { "lang": "Español", "level": "Nativo" },
-        { "lang": "Inglés", "level": "Básico/Intermedio" }
+        {
+          "lang": "Español",
+          "level": "Nativo"
+        },
+        {
+          "lang": "Inglés",
+          "level": "Básico"
+        }
       ],
       "license": "B",
       "car": "Sí",
@@ -34,22 +45,92 @@
     "available_for_internship": false,
     "cv_file": "Carlos_Urzola_CV_2026.pdf",
     "stats": [
-      { "num": "10+", "label": "años de experiencia" },
-      { "num": "8",   "label": "empresas — sectores" }
+      {
+        "num": "10+",
+        "label": "años de experiencia"
+      },
+      {
+        "num": "8",
+        "label": "empresas — sectores"
+      }
+    ],
+    "cv_title": "Technical Product Manager · Consultoría y Gestión TI",
+    "cv_summary": "Profesional en Administración de Empresas y desarrollador multiplataforma, con más de 10 años en consultoría funcional y producto en Colombia y España. Conocimientos de legislación laboral y normas ISO. Hoy construyo PiraroSoft.",
+    "cv_projects": "InmoIAX y RealtyX (CRM y portal inmobiliario) · Digital ADX (portales) · Plataforma de servicios, IA y MCP · Wallet · Job-Job · Store Media",
+    "cv_extra": [
+      "Español nativo · Inglés básico.",
+      "Programación independiente y aprendizaje tecnológico continuo.",
+      "Toda la provincia de Alicante. Carnet B y vehículo propio."
+    ],
+    "cv_skills": [
+      {
+        "title": "Gestión y producto",
+        "text": "Consultoría funcional, requisitos, roadmaps, clientes"
+      },
+      {
+        "title": "Cloud y DevOps",
+        "text": "Linux, Nginx, Docker, SSL, copias, Git"
+      },
+      {
+        "title": "IA",
+        "text": "Integración de modelos, motor de IA, MCP"
+      },
+      {
+        "title": "Seguridad y normas",
+        "text": "OAuth, roles, multi-tenant, ISO"
+      },
+      {
+        "title": "Desarrollo",
+        "text": "Java/Spring, Node.js, Flutter, React, Python"
+      },
+      {
+        "title": "Datos",
+        "text": "PostgreSQL, MySQL, SQL Server, MongoDB, Redis"
+      }
     ]
   },
-
   "methodology": [
-    { "step": "01", "title": "Idea", "desc": "Identificación de la oportunidad de negocio o el problema a resolver." },
-    { "step": "02", "title": "Discovery", "desc": "Investigación de mercado, análisis de usuarios y validación de la propuesta de valor." },
-    { "step": "03", "title": "Requisitos", "desc": "Traducción de la idea en especificaciones funcionales y técnicas detalladas." },
-    { "step": "04", "title": "Arquitectura", "desc": "Diseño del sistema, elección del stack tecnológico y modelado de datos." },
-    { "step": "05", "title": "Roadmap", "desc": "Planificación de entregables, priorización de funcionalidades y definición de hitos." },
-    { "step": "06", "title": "Desarrollo", "desc": "Implementación del producto, apoyada en herramientas de IA para tareas repetitivas y siempre bajo revisión técnica propia." },
-    { "step": "07", "title": "QA", "desc": "Pruebas integrales, auditoría de código y verificación contra los requisitos originales." },
-    { "step": "08", "title": "Despliegue", "desc": "Puesta en producción, monitoreo y ciclo de iteración continua." }
+    {
+      "step": "01",
+      "title": "Idea",
+      "desc": "Identificación de la oportunidad de negocio o el problema a resolver."
+    },
+    {
+      "step": "02",
+      "title": "Discovery",
+      "desc": "Investigación de mercado, análisis de usuarios y validación de la propuesta de valor."
+    },
+    {
+      "step": "03",
+      "title": "Requisitos",
+      "desc": "Traducción de la idea en especificaciones funcionales y técnicas detalladas."
+    },
+    {
+      "step": "04",
+      "title": "Arquitectura",
+      "desc": "Diseño del sistema, elección del stack tecnológico y modelado de datos."
+    },
+    {
+      "step": "05",
+      "title": "Roadmap",
+      "desc": "Planificación de entregables, priorización de funcionalidades y definición de hitos."
+    },
+    {
+      "step": "06",
+      "title": "Desarrollo",
+      "desc": "Implementación del producto, apoyada en herramientas de IA para tareas repetitivas y siempre bajo revisión técnica propia."
+    },
+    {
+      "step": "07",
+      "title": "QA",
+      "desc": "Pruebas integrales, auditoría de código y verificación contra los requisitos originales."
+    },
+    {
+      "step": "08",
+      "title": "Despliegue",
+      "desc": "Puesta en producción, monitoreo y ciclo de iteración continua."
+    }
   ],
-
   "stack": [
     {
       "category": "Gestión, consultoría y producto",
@@ -254,7 +335,6 @@
       "icon": "code"
     }
   ],
-
   "experience": [
     {
       "id": "pirarosoft",
@@ -273,7 +353,9 @@
         "Arquitectura",
         "Cloud",
         "IA"
-      ]
+      ],
+      "period_cv": "Actualidad",
+      "desc_cv": "Producto, arquitectura, infraestructura y desarrollo de una plataforma SaaS."
     },
     {
       "id": "viva-spain",
@@ -293,7 +375,9 @@
         "MySQL",
         "MongoDB",
         "Gestión de Ventas"
-      ]
+      ],
+      "period_cv": "2019 – 2022",
+      "desc_cv": "Diseño y desarrollo del CRM interno; contratos, alquileres, captación y ventas."
     },
     {
       "id": "solmar",
@@ -312,7 +396,9 @@
         "Marketing",
         "Diseño Gráfico",
         "Gestión BD"
-      ]
+      ],
+      "period_cv": "2018 – 2019",
+      "desc_cv": "Web, CRM, imagen corporativa y captación de propiedades."
     },
     {
       "id": "nexo",
@@ -330,7 +416,9 @@
         "CRM",
         "XML",
         "Gestión BD"
-      ]
+      ],
+      "period_cv": "2017 – 2018",
+      "desc_cv": "Web, CRM y exportación XML a portales inmobiliarios."
     },
     {
       "id": "masian",
@@ -349,7 +437,9 @@
         "CSS3",
         "WordPress",
         "SEO"
-      ]
+      ],
+      "period_cv": "2016 – 2017",
+      "desc_cv": "Desarrollo web, WordPress, marketing digital y SEO."
     },
     {
       "id": "dinamics",
@@ -368,7 +458,9 @@
         "C#",
         "ERP",
         "Nómina"
-      ]
+      ],
+      "period_cv": "2015 – 2016",
+      "desc_cv": "Implementación y soporte de software de nómina."
     },
     {
       "id": "cenet",
@@ -388,7 +480,9 @@
         "UX/UI",
         "UML",
         "ISO"
-      ]
+      ],
+      "period_cv": "2015",
+      "desc_cv": "Bases de datos, documentación ISO, facturación electrónica y nómina (+20.000 empleados)."
     },
     {
       "id": "systems",
@@ -406,7 +500,9 @@
         "SQL",
         "Soporte Técnico",
         "Nómina"
-      ]
+      ],
+      "period_cv": "2013 – 2014",
+      "desc_cv": "Soporte e implantación de nómina (+1.000 empleados)."
     },
     {
       "id": "pizza1969",
@@ -424,7 +520,10 @@
         "RRHH",
         "Nómina",
         "Gestión de Personal"
-      ]
+      ],
+      "period_cv": "2013",
+      "company_cv": "Pizza 1969 · Efectividad Humana",
+      "desc_cv": "Selección, contratación, nómina y parafiscales."
     },
     {
       "id": "efectividad",
@@ -445,7 +544,6 @@
       ]
     }
   ],
-
   "projects": [
     {
       "id": "pirarosoft",
@@ -616,7 +714,6 @@
       "icon_bg": "rgba(37,99,235,0.12)"
     }
   ],
-
   "education": [
     {
       "year": 2023,
@@ -624,7 +721,8 @@
       "institution": "",
       "level": "CFGS",
       "current": true,
-      "modules": "Java · Spring Boot · Flutter · Dart · PostgreSQL · SQL Server · MongoDB · JavaScript · Node.js · Android Studio · Figma · Diseño de Interfaces · Acceso a Datos · Programación Multimedia · C# · Python · Unity"
+      "modules": "Java · Spring Boot · Flutter · Dart · PostgreSQL · SQL Server · MongoDB · JavaScript · Node.js · Android Studio · Figma · Diseño de Interfaces · Acceso a Datos · Programación Multimedia · C# · Python · Unity",
+      "cv": true
     },
     {
       "year": 2022,
@@ -666,7 +764,8 @@
       "title": "Derecho Laboral",
       "institution": "Politécnico de Colombia",
       "level": "Curso",
-      "current": false
+      "current": false,
+      "cv": true
     },
     {
       "year": 2016,
@@ -680,14 +779,16 @@
       "title": "Administración de Empresas",
       "institution": "Universidad Antonio Nariño",
       "level": "Profesional",
-      "current": false
+      "current": false,
+      "cv": true
     },
     {
       "year": 2012,
       "title": "Administración de negocios internacionales",
       "institution": "Corporación Universitaria Remington",
       "level": "Profesional",
-      "current": false
+      "current": false,
+      "cv": true
     },
     {
       "year": 2012,

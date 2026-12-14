@@ -41,7 +41,6 @@ fetch('data/data.json')
     // 1. Render all sections first
     safeRender(renderHero, data.profile);
     safeRender(renderStack, data.stack);
-    safeRender(renderPersonal, data.profile);
     safeRender(renderAbout, data.profile, data.experience);
     safeRender(renderPortfolio, data.projects);
     safeRender(renderFormacion, data.education);
@@ -88,7 +87,7 @@ function renderHero(p) {
       <p class="hero-title">${p.title_es}</p>
        <p class="hero-desc">${p.bio_es}</p>
        <div class="hero-cta">
-        <a href="index2.html" class="btn-primary" style="text-decoration: none;">Ver CV Vite 2026</a>
+        <a href="cv.html" class="btn-primary" style="text-decoration: none;">Ver CV</a>
         <a class="btn-version cv-download-btn" href="Carlos_Urzola_CV_2026.pdf" download="CV_Carlos_Urzola_2026.pdf" style="text-decoration: none; display: inline-flex; align-items: center;">↓ Descargar CV</a>
         <a class="btn-outline" href="#portfolio">Ver proyectos →</a>
       </div>
@@ -191,22 +190,6 @@ function renderAbout(p, experience) {
   document.getElementById('exp-list').innerHTML = expHtml;
 }
 
-function renderPersonal(p) {
-  const info = p.personal_info;
-  if (!info) return;
-
-  document.getElementById('personal-data').innerHTML = `
-    <div class="data-item"><span class="data-label">Residencia/Permiso:</span> <span class="data-value">${info.residence_permit || '---'}</span></div>
-    <div class="data-item"><span class="data-label">Idiomas:</span> <span class="data-value">${info.languages.map(l => `${l.lang} (${l.level})`).join(', ')}</span></div>
-    <div class="data-item"><span class="data-label">Carnet/Coche:</span> <span class="data-value">${info.license || '---'} ${info.car ? '/ ' + info.car : ''}</span></div>
-    <div class="data-item"><span class="data-label">Dispon. Viajes:</span> <span class="data-value">${info.travel_available || '---'}</span></div>
-    <div class="data-item"><span class="data-label">Dispon. Traslado:</span> <span class="data-value">${info.relocation_available || '---'}</span></div>
-  `;
-
-  document.getElementById('hobbies-container').innerHTML = p.hobbies.map(h => `
-    <span class="hobby-tag">${h}</span>
-  `).join('');
-}
 
 function renderAiJourney(journey) {
   const el = document.getElementById('ai-journey-list');

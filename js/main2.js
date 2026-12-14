@@ -27,12 +27,7 @@ async function initV2() {
       <a href="https://${p.linkedin}" target="_blank">${p.linkedin}</a>
     `;
 
-    document.getElementById('v2-personal').innerHTML = `
-      <div><strong>Residencia/Permiso:</strong> ${p.personal_info.residence_permit || '---'}</div>
-      <div><strong>Idiomas:</strong> ${p.personal_info.languages.map(l => `<span>${l.lang}</span> (<span>${l.level}</span>)`).join(', ')}</div>
-      <div><strong>Carnet/Coche:</strong> ${p.personal_info.license || '---'} ${p.personal_info.car ? `/ <span>${p.personal_info.car}</span>` : ''}</div>
-      <div><strong>Disponibilidad:</strong> <span>Viajes:</span> <span>${p.personal_info.travel_available || '---'}</span>, <span>Traslado:</span> <span>${p.personal_info.relocation_available || '---'}</span></div>
-    `;
+    document.getElementById('v2-personal').innerHTML = p.cv_extra.map(t => `<div>${t}</div>`).join('');
 
     document.getElementById('v2-profile').innerHTML = `
       ${p.bio_es}<br><br>

@@ -2,44 +2,41 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=820">
 <title>Carlos Urzola — CV</title>
 <style>
   @page { size: A4; margin: 0; }
   * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  body { font: 9.2pt/1.45 'Manrope', 'Liberation Sans', Arial, sans-serif; color: #27272a; background: #52525b; }
-  .sheet { position: relative; width: 210mm; min-height: 594mm; margin: 0 auto; background: linear-gradient(90deg, #18181b 68mm, #fff 68mm); }
-  aside { position: absolute; left: 0; width: 68mm; padding: 11mm 7mm; color: #e4e4e7; font-size: 8.4pt; }
-  #side1 { top: 0; }
-  #side2 { top: 312mm; padding-top: 0; }
-  aside img { display: block; width: 42mm; height: 42mm; border-radius: 50%; object-fit: cover; object-position: top; margin: 0 auto 7mm; border: 1.2mm solid #2563eb; }
-  aside h2 { font-size: 9.4pt; color: #60a5fa; text-transform: uppercase; letter-spacing: .08em; border-bottom: 1px solid #3f3f46; padding-bottom: 1mm; margin: 5mm 0 2.5mm; }
-  aside h2:first-child { margin-top: 0; }
-  aside p { margin-bottom: 1.6mm; overflow-wrap: anywhere; }
-  aside b { display: block; color: #fff; }
-  table { width: 100%; border-collapse: collapse; }
-  main { display: block; margin-left: 68mm; padding: 0 9mm; }
-  .space { height: 11mm; }
-  h1 { font-size: 27pt; line-height: 1.1; color: #18181b; }
-  .role { color: #2563eb; font-weight: 700; font-size: 10.5pt; margin: 2mm 0 5mm; }
-  main h2 { font-size: 11pt; text-transform: uppercase; letter-spacing: .06em; border-bottom: 2px solid #2563eb; padding-bottom: 1mm; margin: 5mm 0 3mm; break-after: avoid; }
-  .item { margin-bottom: 3.2mm; break-inside: avoid; }
-  .head { display: flex; justify-content: space-between; gap: 3mm; font-weight: 700; font-size: 9.8pt; }
-  .head span:last-child { white-space: nowrap; color: #2563eb; font-size: 8.6pt; }
-  .sub { color: #71717a; font-size: 8.6pt; margin-bottom: .6mm; }
-  .lang-toggle { display: none; }
+  body { font: 10.8px/1.4 'Manrope', 'Liberation Sans', Arial, sans-serif; color: #27272a; background: #52525b; }
+  .sheet { display: flex; width: 794px; height: 1122px; overflow: hidden; margin: 0 auto; background: #fff; }
+  aside { width: 250px; flex: none; background: #18181b; color: #e4e4e7; padding: 28px 22px; }
+  aside img { display: block; width: 140px; height: 140px; border-radius: 50%; object-fit: cover; object-position: top; margin: 0 auto 6px; border: 4px solid #2563eb; }
+  .sin-foto aside img { display: none; }
+  h2 { font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; border-bottom: 1.5px solid #2563eb; padding-bottom: 4px; margin: 14px 0 8px; color: #18181b; }
+  aside h2 { color: #60a5fa; border-color: #3f3f46; }
+  aside h2:first-of-type { margin-top: 14px; }
+  .sin-foto aside h2:first-of-type { margin-top: 0; }
+  aside p { margin-bottom: 4px; overflow-wrap: anywhere; }
+  aside .block { margin-bottom: 6px; }
+  aside b { display: block; color: #fff; font-size: 11px; }
+  aside small { font-size: 10.3px; color: #a1a1aa; }
+  main { flex: 1; min-width: 0; padding: 30px 28px; }
+  h1 { font-size: 34px; line-height: 1.1; color: #18181b; }
+  .role { color: #2563eb; font-weight: 700; font-size: 12.5px; margin-top: 6px; }
+  .job { margin-bottom: 7px; }
+  .head { display: flex; justify-content: space-between; gap: 8px; font-weight: 700; font-size: 11.3px; }
+  .head span:last-child { color: #2563eb; white-space: nowrap; font-size: 10.3px; }
+  .company { font-size: 10.3px; color: #71717a; }
+  .bar { position: fixed; top: 12px; right: 12px; display: flex; gap: 8px; }
+  .bar a { background: #fff; color: #18181b; text-decoration: none; border-radius: 8px; padding: 8px 14px; font-weight: 700; font-size: 13px; }
+  .lang-toggle { position: fixed; top: 60px; right: 12px; width: 44px; height: 44px; border-radius: 50%; border: 0; background: #fff; font-weight: 700; cursor: pointer; }
+  @media print { body { background: none; } .bar, .lang-toggle, #cv-modal { display: none !important; } .sheet { margin: 0; } }
 </style>
 </head>
 <body>
-<div class="sheet">
-  <aside id="side1"></aside>
-  <aside id="side2"></aside>
-  <table>
-    <thead><tr><td><div class="space"></div></td></tr></thead>
-    <tbody><tr><td><main id="main"></main></td></tr></tbody>
-    <tfoot><tr><td><div class="space"></div></td></tr></tfoot>
-  </table>
-</div>
+<div class="bar"><a href="index.html">← Volver al Portfolio</a><a href="#" class="cv-download-btn">↓ Descargar CV</a></div>
+<div class="sheet"><aside id="side"></aside><main id="main"></main></div>
+<script src="js/cv-chooser.js"></script>
 <script src="js/i18n.js"></script>
 <script src="js/cv.js"></script>
 </body>
