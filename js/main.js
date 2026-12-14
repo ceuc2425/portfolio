@@ -407,7 +407,7 @@ function initActiveNav() {
 }
 // ── CARRUSELES ────────────────────────────────────────────────
 function initSliders() {
-  ['stack-container', 'methodology-grid'].forEach(id => {
+  ['projects-grid', 'stack-container', 'methodology-grid'].forEach(id => {
     const track = document.getElementById(id);
     if (!track) return;
     track.classList.add('slider');

@@ -255,8 +255,8 @@
       "company": "PiraroSoft",
       "sector_es": "Proyecto propio · Software SaaS",
       "sector_en": "Own project · SaaS",
-      "role_es": "Fundador y desarrollador",
-      "role_en": "Founder & Developer",
+      "role_es": "Fundador y CTO",
+      "role_en": "Founder & CTO",
       "period": "Actualidad",
       "duration_es": "en curso",
       "duration_en": "ongoing",
@@ -550,6 +550,63 @@
       "doc": "",
       "media": "media/wallet.mp4",
       "icon": "wallet",
+      "icon_bg": "rgba(37,99,235,0.12)"
+    },
+    {
+      "id": "store-media",
+      "title": "Store Media",
+      "summary": "Cuatro servicios independientes para archivos: bóveda cifrada, análisis de medios, almacenamiento personal cifrado y marketplace de contenido.",
+      "stack": [
+        "Spring Boot",
+        "PostgreSQL",
+        "Docker",
+        "MinIO"
+      ],
+      "my_role": "Desarrollador · Diseño de Arquitectura",
+      "status": "wip",
+      "github": "",
+      "demo": "",
+      "doc": "",
+      "media": "",
+      "icon": "archive",
+      "icon_bg": "rgba(37,99,235,0.12)"
+    },
+    {
+      "id": "job-job",
+      "title": "Job-Job",
+      "summary": "Bolsa de empleo para candidatos y empresas: ofertas, CVs privados, candidaturas y chat.",
+      "stack": [
+        "React",
+        "Fastify",
+        "PostgreSQL",
+        "Redis"
+      ],
+      "my_role": "Desarrollador · Diseño de Arquitectura",
+      "status": "wip",
+      "github": "",
+      "demo": "",
+      "doc": "",
+      "media": "",
+      "icon": "briefcase",
+      "icon_bg": "rgba(37,99,235,0.12)"
+    },
+    {
+      "id": "multiservices",
+      "title": "Multiservices",
+      "summary": "Marketplace de servicios en la Costa Blanca: directorio de profesionales, chat, reseñas y asistente con IA.",
+      "stack": [
+        "Node.js",
+        "Express",
+        "Prisma",
+        "PostgreSQL"
+      ],
+      "my_role": "Desarrollador · Diseño de Arquitectura",
+      "status": "wip",
+      "github": "",
+      "demo": "",
+      "doc": "",
+      "media": "",
+      "icon": "wrench",
       "icon_bg": "rgba(37,99,235,0.12)"
     }
   ],
