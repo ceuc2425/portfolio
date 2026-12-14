@@ -573,7 +573,7 @@
       "github": "",
       "demo": "",
       "doc": "",
-      "media": "",
+      "media": "media/store-media.mp4",
       "icon": "archive",
       "icon_bg": "rgba(37,99,235,0.12)"
     },
@@ -592,7 +592,7 @@
       "github": "",
       "demo": "",
       "doc": "",
-      "media": "",
+      "media": "media/job-job.mp4",
       "icon": "briefcase",
       "icon_bg": "rgba(37,99,235,0.12)"
     },
@@ -611,7 +611,7 @@
       "github": "",
       "demo": "",
       "doc": "",
-      "media": "",
+      "media": "media/multiservices.mp4",
       "icon": "wrench",
       "icon_bg": "rgba(37,99,235,0.12)"
     }
