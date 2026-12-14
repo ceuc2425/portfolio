@@ -4,6 +4,22 @@ async function initV2() {
     const data = await r.json();
     const p = data.profile;
 
+    // Education Categorization
+    const professionalLevels = ['Profesional', 'CFGS', 'Técnico', 'Bachillerato'];
+    const techKeywords = ['programación', 'web', 'php', 'javascript', 'html', 'css', 'java', 'software', 'multiplataforma', 'informática', 'digital'];
+
+    const mainEdu = data.education.filter(e => professionalLevels.includes(e.level));
+    const techEdu = data.education.filter(e => 
+      !professionalLevels.includes(e.level) && 
+      (techKeywords.some(kw => e.title.toLowerCase().includes(kw)) || techKeywords.some(kw => e.institution.toLowerCase().includes(kw)))
+    );
+    const otherEdu = data.education.filter(e => 
+      !professionalLevels.includes(e.level) && 
+      !(techKeywords.some(kw => e.title.toLowerCase().includes(kw)) || techKeywords.some(kw => e.institution.toLowerCase().includes(kw)))
+    );
+
+    await translateData(data);
+
     document.getElementById('v2-name').innerText = p.name;
     document.getElementById('v2-title').innerText = p.title_es;
     document.getElementById('v2-contact').innerHTML = `
@@ -40,20 +56,6 @@ async function initV2() {
       </div>
     `).join('');
 
-    // Education Categorization
-    const professionalLevels = ['Profesional', 'CFGS', 'Técnico', 'Bachillerato'];
-    const techKeywords = ['programación', 'web', 'php', 'javascript', 'html', 'css', 'java', 'software', 'multiplataforma', 'informática', 'digital'];
-
-    const mainEdu = data.education.filter(e => professionalLevels.includes(e.level));
-    const techEdu = data.education.filter(e => 
-      !professionalLevels.includes(e.level) && 
-      (techKeywords.some(kw => e.title.toLowerCase().includes(kw)) || techKeywords.some(kw => e.institution.toLowerCase().includes(kw)))
-    );
-    const otherEdu = data.education.filter(e => 
-      !professionalLevels.includes(e.level) && 
-      !(techKeywords.some(kw => e.title.toLowerCase().includes(kw)) || techKeywords.some(kw => e.institution.toLowerCase().includes(kw)))
-    );
-
     document.getElementById('v2-education-main').innerHTML = mainEdu.map(e => `
       <div class="cv-edu-item">
         <div class="cv-edu-main">${[e.title, e.institution].filter(Boolean).join(' - ')}</div>
@@ -76,7 +78,7 @@ async function initV2() {
     `).join('');
 
     document.getElementById('v2-projects').innerHTML = data.projects.map(pr => `
-      <div class="cv-skill-cat"><strong>${pr.title}:</strong> ${pr.summary.replace(' Vídeo con datos de prueba.', '')}</div>
+      <div class="cv-skill-cat"><strong>${pr.title}:</strong> ${pr.summary.replace(/ (Vídeo con datos de prueba|Video with test data)\./, '')}</div>
     `).join('');
 
     document.getElementById('v2-skills').innerHTML = data.stack.map(cat => `
@@ -84,6 +86,8 @@ async function initV2() {
         <strong>${cat.category}:</strong> ${cat.items.map(i => i.name).join(', ')}
       </div>
     `).join('');
+
+    await translatePage();
 
   } catch (e) {
     console.error('Error loading V2:', e);

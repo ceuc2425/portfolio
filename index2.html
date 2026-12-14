@@ -128,7 +128,9 @@
     }
       .cv-skills-grid { display: block !important; }
     .cv-skill-cat { margin-bottom: 8px; }
-      @page { size: A4; margin: 14mm; }
+      .lang-toggle { position: fixed; top: 4.5rem; right: 1rem; width: 44px; height: 44px; border-radius: 50%; border: 1px solid #ccc; background: #fff; color: #111; font-weight: 700; cursor: pointer; }
+    @media print { .lang-toggle { display: none !important; } }
+    @page { size: A4; margin: 14mm; }
     @media print {
       .nav-v2, .btn-download-pdf { display: none !important; }
       body { background: #fff !important; margin: 0; padding: 0; }
@@ -192,6 +194,7 @@
     </div>
   </div>
 
+  <script src="js/i18n.js"></script>
   <script src="js/main2.js"></script>
 </body>
 </html>

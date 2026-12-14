@@ -35,6 +35,7 @@ fetch('data/data.json')
     if (!r.ok) throw new Error('Network response was not ok');
     return r.json();
   })
+  .then(translateData)
   .then(data => {
     console.log('Data loaded successfully');
     
@@ -58,6 +59,7 @@ fetch('data/data.json')
     safeRender(initCarousel, 'projects-grid');
     safeRender(initCarousel, 'methodology-grid');
     safeRender(initVideoModal);
+    translatePage();
     
     // Final icon pass to ensure all new elements have icons
     if (window.lucide) {
