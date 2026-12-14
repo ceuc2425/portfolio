@@ -492,15 +492,13 @@ function initCarousel(id) {
 
   // giro automático: solo a la vista, sin ratón ni foco encima y sin ventana abierta
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  let inView = false, hover = false;
-  new IntersectionObserver(([e]) => { inView = e.isIntersecting; }, { threshold: 0.5 }).observe(track);
-  [track, nav].forEach(el => {
-    el.addEventListener('mouseenter', () => { hover = true; });
-    el.addEventListener('mouseleave', () => { hover = false; });
-  });
+  let inView = false;
+  new IntersectionObserver(([e]) => { inView = e.isIntersecting; }, { threshold: 0.25 }).observe(track);
   setInterval(() => {
-    const busy = hover || document.hidden || document.querySelector('dialog[open]') ||
-      track.contains(document.activeElement) || nav.contains(document.activeElement);
+    // solo se detiene con el ratón sobre la tarjeta central o al navegar con teclado
+    const busy = document.hidden || document.querySelector('dialog[open]') ||
+      (matchMedia('(hover: hover)').matches && cards[current].matches(':hover')) ||
+      track.querySelector(':focus-visible') || nav.querySelector(':focus-visible');
     if (inView && !busy) go(current + 1);
   }, id === 'projects-grid' ? 5500 : 4000);
 }
