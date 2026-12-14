@@ -730,8 +730,8 @@ body.v2-mode .hero-name span {
 #about,#methodology{overflow-x:clip}
 @supports (animation-timeline:view()){
   @media screen and (prefers-reduced-motion:no-preference){
-    .project-card:nth-child(odd),.method-card:nth-child(odd){animation:armarIzq linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
-    .project-card:nth-child(even),.method-card:nth-child(even){animation:armarDer linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
+    .project-card:nth-child(odd),.method-card:nth-child(odd){animation:armarIzq linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
+    .project-card:nth-child(even),.method-card:nth-child(even){animation:armarDer linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
     .section-title{animation:armarSube linear both;animation-timeline:view();animation-range:entry 0% cover 25%}
   }
 }

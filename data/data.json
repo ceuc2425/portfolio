@@ -1,16 +1,16 @@
 {
   "profile": {
     "name": "Carlos Urzola",
-    "title_es": "Gestión TI y Consultoría · Arquitectura de Software · Cloud, IA y Seguridad",
-    "title_en": "IT Management & Consulting · Software Architecture · Cloud, AI & Security",
+    "title_es": "Technical Product Manager · Consultoría y Gestión TI · Arquitectura de Software",
+    "title_en": "Technical Product Manager · IT Consulting & Management · Software Architecture",
     "email": "carlosxcrew@gmail.com",
     "phone": "+34 631-613-983",
     "web": "https://carlos-urzola.netlify.app/",
     "linkedin": "linkedin.com/in/carlos-urzola-eu",
     "location": "Alicante, España · Disponible remoto",
-    "bio_es": "Más de 10 años en consultoría funcional, análisis de procesos y soluciones tecnológicas en Colombia y España. Conecto las necesidades del negocio con la ejecución técnica: producto, arquitectura, infraestructura, seguridad e inteligencia artificial. Hoy estoy construyendo PiraroSoft.",
-    "bio_es2": "Como proyecto personal, diseño y desarrollo PiraroSoft, una plataforma de gestión donde aplico principios de arquitectura como multi-tenancy, idempotencia y una metodología de desarrollo por fases. Uso herramientas de IA para acelerar la implementación, pero las decisiones de arquitectura y de producto las tomo yo.",
-    "bio_es3": "Mi objetivo es que la tecnología esté al servicio del negocio: entender bien el problema antes de diseñar la solución, y construir pensando en la calidad y la escalabilidad reales del producto.",
+    "bio_es": "Profesional en Administración de Empresas y desarrollador de aplicaciones multiplataforma, con más de 10 años en consultoría funcional, producto y soluciones tecnológicas en Colombia y España.",
+    "bio_es2": "Tengo conocimientos de legislación laboral, con formación en Derecho Laboral, y de normas ISO: he elaborado documentación de procesos bajo norma ISO.",
+    "bio_es3": "Conecto las necesidades del negocio con la ejecución técnica: producto, arquitectura, infraestructura, seguridad e inteligencia artificial. Hoy estoy construyendo PiraroSoft.",
     "philosophy": "Antes de escribir código, entiendo el negocio y diseño la arquitectura. La IA es una herramienta que acelera la implementación, no un sustituto de las decisiones técnicas.",
     "how_i_work": [
       "Primero entiendo el negocio, luego diseño la solución.",
@@ -274,8 +274,8 @@
       "company": "Viva Spain",
       "sector_es": "Inmobiliaria & Construcción",
       "sector_en": "Real Estate & Construction",
-      "role_es": "Consultor de Ventas e Informático",
-      "role_en": "Sales & IT Consultant",
+      "role_es": "Director General",
+      "role_en": "General Manager",
       "period": "03/2019 – 04/2022",
       "duration_es": "38 meses",
       "duration_en": "38 months",
@@ -530,7 +530,7 @@
       "github": "",
       "demo": "",
       "doc": "",
-      "media": "",
+      "media": "media/wallet.mp4",
       "icon": "wallet",
       "icon_bg": "rgba(37,99,235,0.12)"
     }
