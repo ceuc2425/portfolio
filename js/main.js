@@ -55,9 +55,9 @@ fetch('data/data.json')
     initActiveNav();
     
     safeRender(initPdfDownload, data);
-    safeRender(initSliders);
     safeRender(initCarousel, 'stack-container');
     safeRender(initCarousel, 'projects-grid');
+    safeRender(initCarousel, 'methodology-grid');
     safeRender(initVideoModal);
     
     // Final icon pass to ensure all new elements have icons
@@ -405,28 +405,6 @@ function initActiveNav() {
     links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#'+current));
   }, { passive:true });
 }
-// ── CARRUSELES ────────────────────────────────────────────────
-function initSliders() {
-  ['methodology-grid'].forEach(id => {
-    const track = document.getElementById(id);
-    if (!track) return;
-    track.classList.add('slider');
-    const nav = document.createElement('div');
-    nav.className = 'slider-nav';
-    [['‹', -1, 'Anterior'], ['›', 1, 'Siguiente']].forEach(([txt, dir, label]) => {
-      const b = document.createElement('button');
-      b.type = 'button';
-      b.textContent = txt;
-      b.setAttribute('aria-label', label);
-      b.onclick = () => track.scrollBy({ left: dir * (track.firstElementChild.offsetWidth + 16), behavior: 'smooth' });
-      nav.appendChild(b);
-    });
-    track.before(nav);
-    // las tarjetas fuera de la vista no deben quedarse transparentes
-    track.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
-  });
-}
-
 // ── VÍDEO EN GRANDE ───────────────────────────────────────────
 function initVideoModal() {
   const modal = document.createElement('dialog');
@@ -511,4 +489,18 @@ function initCarousel(id) {
 
   track.after(nav);
   go(0);
+
+  // giro automático: solo a la vista, sin ratón ni foco encima y sin ventana abierta
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  let inView = false, hover = false;
+  new IntersectionObserver(([e]) => { inView = e.isIntersecting; }, { threshold: 0.5 }).observe(track);
+  [track, nav].forEach(el => {
+    el.addEventListener('mouseenter', () => { hover = true; });
+    el.addEventListener('mouseleave', () => { hover = false; });
+  });
+  setInterval(() => {
+    const busy = hover || document.hidden || document.querySelector('dialog[open]') ||
+      track.contains(document.activeElement) || nav.contains(document.activeElement);
+    if (inView && !busy) go(current + 1);
+  }, id === 'projects-grid' ? 5500 : 4000);
 }
