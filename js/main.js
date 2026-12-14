@@ -56,6 +56,8 @@ fetch('data/data.json')
     
     safeRender(initPdfDownload, data);
     safeRender(initSliders);
+    safeRender(initCarousel, 'stack-container');
+    safeRender(initCarousel, 'projects-grid');
     safeRender(initVideoModal);
     
     // Final icon pass to ensure all new elements have icons
@@ -116,7 +118,7 @@ function renderStack(stack) {
 
   const modal = document.createElement('dialog');
   modal.id = 'skill-modal';
-  modal.innerHTML = '<img alt=""><div class="modal-bar"><span></span><button type="button">Cerrar ✕</button></div><ul></ul>';
+  modal.innerHTML = '<div class="modal-bar"><span></span><button type="button">Cerrar ✕</button></div><ul></ul>';
   document.body.appendChild(modal);
   modal.querySelector('button').onclick = () => modal.close();
   modal.addEventListener('click', e => { if (e.target === modal) modal.close(); });
@@ -125,9 +127,8 @@ function renderStack(stack) {
     const card = document.createElement('button');
     card.type = 'button';
     card.className = 'skill-card';
-    card.innerHTML = `<img src="${cat.image}" alt="" loading="lazy"><span class="skill-card-text"><strong>${cat.category}</strong><small>${cat.items.length} competencias · ver detalle</small></span>`;
+    card.innerHTML = `<span class="skill-icon"><i data-lucide="${cat.icon}"></i></span><span class="skill-card-text"><strong>${cat.category}</strong><small>${cat.items.length} competencias · ver detalle</small></span>`;
     card.onclick = () => {
-      modal.querySelector('img').src = cat.image;
       modal.querySelector('span').textContent = cat.category;
       modal.querySelector('ul').innerHTML = cat.items.map(i => `<li>${i.name}</li>`).join('');
       modal.showModal();
@@ -135,40 +136,7 @@ function renderStack(stack) {
     track.appendChild(card);
   });
 
-  const cards = [...track.children];
-  let current = 0;
-  const go = i => {
-    current = (i + cards.length) % cards.length;
-    const c = cards[current];
-    track.scrollTo({ left: c.offsetLeft - (track.clientWidth - c.offsetWidth) / 2, behavior: 'smooth' });
-  };
-  const nav = document.createElement('div');
-  nav.className = 'carousel-nav';
-  nav.innerHTML = '<button type="button" aria-label="Anterior">‹</button><div class="dots"></div><button type="button" aria-label="Siguiente">›</button>';
-  const [prev, next] = nav.querySelectorAll(':scope > button');
-  prev.onclick = () => go(current - 1);
-  next.onclick = () => go(current + 1);
-  const dots = stack.map((cat, i) => {
-    const d = document.createElement('button');
-    d.type = 'button';
-    d.className = 'dot';
-    d.setAttribute('aria-label', cat.category);
-    d.onclick = () => go(i);
-    nav.querySelector('.dots').appendChild(d);
-    return d;
-  });
-  track.after(nav);
 
-  // destaca la tarjeta que queda en el centro
-  const mark = () => {
-    const mid = track.scrollLeft + track.clientWidth / 2;
-    const dist = c => Math.abs(c.offsetLeft + c.offsetWidth / 2 - mid);
-    current = cards.reduce((best, c, i) => dist(c) < dist(cards[best]) ? i : best, 0);
-    cards.forEach((c, i) => c.classList.toggle('active', i === current));
-    dots.forEach((d, i) => d.classList.toggle('active', i === current));
-  };
-  track.addEventListener('scroll', mark, { passive: true });
-  requestAnimationFrame(mark);
 }
 
 function renderAbout(p, experience) {
@@ -439,7 +407,7 @@ function initActiveNav() {
 }
 // ── CARRUSELES ────────────────────────────────────────────────
 function initSliders() {
-  ['projects-grid', 'methodology-grid'].forEach(id => {
+  ['methodology-grid'].forEach(id => {
     const track = document.getElementById(id);
     if (!track) return;
     track.classList.add('slider');
@@ -481,4 +449,66 @@ function initVideoModal() {
       video.play();
     });
   });
+}
+
+// Carrusel circular: la tarjeta activa siempre queda en el centro
+function initCarousel(id) {
+  const track = document.getElementById(id);
+  if (!track || !track.children.length) return;
+  track.classList.add('carousel');
+  const cards = [...track.children];
+  const n = cards.length;
+  let current = 0;
+
+  const nav = document.createElement('div');
+  nav.className = 'carousel-nav';
+  nav.innerHTML = '<button type="button" aria-label="Anterior">‹</button><div class="dots"></div><button type="button" aria-label="Siguiente">›</button>';
+  const [prev, next] = nav.querySelectorAll(':scope > button');
+  const dots = cards.map((card, i) => {
+    const d = document.createElement('button');
+    d.type = 'button';
+    d.className = 'dot';
+    d.setAttribute('aria-label', `Tarjeta ${i + 1}`);
+    d.onclick = () => go(i);
+    nav.querySelector('.dots').appendChild(d);
+    return d;
+  });
+
+  function go(i) {
+    current = (i + n) % n;
+    cards.forEach((c, k) => {
+      const o = ((k - current + n + Math.floor(n / 2)) % n) - Math.floor(n / 2);
+      c.style.setProperty('--o', o);
+      c.classList.add('visible');
+      c.classList.toggle('active', o === 0);
+      c.classList.toggle('far', Math.abs(o) > 1);
+      c.inert = Math.abs(o) > 1;
+      dots[k].classList.toggle('active', o === 0);
+    });
+  }
+  prev.onclick = () => go(current - 1);
+  next.onclick = () => go(current + 1);
+
+  // deslizar con el dedo o arrastrando
+  let startX = null, dragged = false;
+  track.addEventListener('pointerdown', e => { startX = e.clientX; dragged = false; });
+  track.addEventListener('pointerup', e => {
+    if (startX !== null && Math.abs(e.clientX - startX) > 40) {
+      dragged = true;
+      go(current + (e.clientX < startX ? 1 : -1));
+    }
+    startX = null;
+  });
+  // pulsar una tarjeta lateral la trae al centro; solo la central abre el detalle
+  track.addEventListener('click', e => {
+    const i = cards.findIndex(c => c.contains(e.target));
+    if (dragged || (i >= 0 && i !== current)) {
+      e.stopPropagation();
+      e.preventDefault();
+      if (!dragged) go(i);
+    }
+  }, true);
+
+  track.after(nav);
+  go(0);
 }

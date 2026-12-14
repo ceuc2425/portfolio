@@ -767,16 +767,21 @@ body.v2-mode .hero-name span {
 #projects-grid.slider{padding-top:.5rem}
 #projects-grid.slider>*{flex-basis:min(86%,380px)}
 
-/* Competencias: carrusel con la tarjeta central destacada */
-#stack .carousel{--w:min(78vw,380px);display:flex!important;gap:1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:1.5rem calc(50% - var(--w) / 2);position:relative;width:100%}
-#stack .carousel::-webkit-scrollbar{display:none}
-.skill-card{flex:0 0 var(--w);height:440px;position:relative;scroll-snap-align:center;border:0;padding:0;border-radius:20px;overflow:hidden;cursor:pointer;background:#111113;color:#fff;text-align:left;opacity:.5;scale:.9;transition:opacity .6s,scale .6s,box-shadow .6s}
-.skill-card.active{opacity:1;scale:1;box-shadow:0 24px 48px -24px rgba(15,23,42,.55)}
-.skill-card img{width:100%;height:100%;object-fit:cover;display:block;transition:scale 1.2s ease}
-.skill-card:hover img{scale:1.05}
-.skill-card-text{position:absolute;inset:auto 0 0 0;padding:4rem 1.5rem 1.5rem;background:linear-gradient(transparent,rgba(10,10,12,.92) 55%);display:flex;flex-direction:column;gap:.4rem}
-.skill-card-text strong{font-family:var(--serif);font-size:1.35rem;line-height:1.25}
-.skill-card-text small{font-size:.9rem;color:#cbd5e1}
+/* Carrusel centrado: todas las tarjetas comparten celda y se desplazan según --o */
+#stack-container.carousel,#projects-grid.carousel{--w:min(76vw,300px);--gap:1.25rem;display:grid!important;grid-template-columns:100%;justify-items:center;align-items:stretch;overflow:hidden;width:100%;max-width:none;padding:1rem 0 1.5rem;touch-action:pan-y}
+#projects-grid.carousel{--w:min(82vw,350px)}
+.carousel>*{grid-area:1/1;width:var(--w);margin:0;translate:calc(var(--o,0) * (var(--w) + var(--gap))) 0;scale:.9;opacity:.45;user-select:none;transition:translate .6s cubic-bezier(.22,.61,.36,1),scale .6s,opacity .6s,box-shadow .6s,border-color .6s}
+.carousel>.active{scale:1;opacity:1;z-index:2}
+.carousel>.far{opacity:0;pointer-events:none}
+#projects-grid.carousel>.project-card:hover,#projects-grid.carousel>.project-card:focus-within{translate:calc(var(--o,0) * (var(--w) + var(--gap))) 0}
+#projects-grid.carousel>.project-card.active:hover{translate:0 -4px}
+.skill-card{height:240px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;padding:1.5rem;border:1px solid var(--border2);border-radius:18px;background:var(--bg);color:var(--text);text-align:center;cursor:pointer}
+.skill-card.active{border-color:var(--blue);box-shadow:0 18px 36px -24px rgba(15,23,42,.45)}
+.skill-icon{width:64px;height:64px;border-radius:16px;display:grid;place-items:center;background:rgba(37,99,235,.12);color:var(--blue)}
+.skill-icon svg{width:30px;height:30px}
+.skill-card-text{display:flex;flex-direction:column;gap:.35rem}
+.skill-card-text strong{font-family:var(--serif);font-size:1.1rem;line-height:1.3}
+.skill-card-text small{font-size:.85rem;color:var(--text2,#64748b)}
 .carousel-nav{display:flex;justify-content:center;align-items:center;gap:1rem}
 .carousel-nav>button{width:44px;height:44px;border-radius:50%;border:1px solid var(--border2);background:var(--bg);color:var(--text);font-size:1.2rem;cursor:pointer}
 .carousel-nav .dots{display:flex;gap:.5rem}
@@ -784,7 +789,6 @@ body.v2-mode .hero-name span {
 .carousel-nav .dot.active{width:28px;background:var(--blue)}
 #skill-modal{margin:auto;padding:0;border:0;border-radius:18px;width:min(560px,92vw);max-height:88vh;background:var(--bg);color:var(--text)}
 #skill-modal::backdrop{background:rgba(0,0,0,.75)}
-#skill-modal>img{width:100%;height:200px;object-fit:cover;display:block}
 #skill-modal .modal-bar{font-size:1.15rem;padding:1rem 1.5rem}
 #skill-modal .modal-bar button{color:var(--text);border-color:var(--border2)}
 #skill-modal ul{list-style:none;padding:0 1.5rem 1.5rem;display:flex;flex-wrap:wrap;gap:.5rem}
