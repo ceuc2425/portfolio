@@ -83,7 +83,8 @@
           "name": "Procesos de nómina, ERP y CRM",
           "learning": false
         }
-      ]
+      ],
+      "image": "img/comp/gestion.jpg"
     },
     {
       "category": "Cloud, infraestructura y DevOps",
@@ -117,7 +118,8 @@
           "name": "Linux y Bash",
           "learning": false
         }
-      ]
+      ],
+      "image": "img/comp/cloud.jpg"
     },
     {
       "category": "Inteligencia artificial",
@@ -143,7 +145,8 @@
           "name": "Desarrollo asistido por IA",
           "learning": false
         }
-      ]
+      ],
+      "image": "img/comp/ia.jpg"
     },
     {
       "category": "Seguridad y normas",
@@ -169,7 +172,8 @@
           "name": "Documentación bajo norma ISO",
           "learning": false
         }
-      ]
+      ],
+      "image": "img/comp/seguridad.jpg"
     },
     {
       "category": "Arquitectura y datos",
@@ -211,7 +215,8 @@
           "name": "Redis",
           "learning": false
         }
-      ]
+      ],
+      "image": "img/comp/datos.jpg"
     },
     {
       "category": "Desarrollo",
@@ -245,7 +250,8 @@
           "name": "Python",
           "learning": false
         }
-      ]
+      ],
+      "image": "img/comp/desarrollo.jpg"
     }
   ],
 

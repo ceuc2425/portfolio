@@ -110,33 +110,65 @@ function renderHero(p) {
 }
 
 function renderStack(stack) {
-  const container = document.getElementById('stack-container');
-  if (!container || !stack) return;
+  const track = document.getElementById('stack-container');
+  if (!track || !stack) return;
+  track.className = 'carousel';
 
-  container.innerHTML = stack.map(cat => {
-    const itemsHtml = cat.items.map(i => {
-      if (i.name.includes(':')) {
-        const [prefix, content] = i.name.split(':');
-        return `<div class="stack-item-row"><strong>${prefix}:</strong> ${content}</div>`;
-      }
-      return `<span class="skill-pill">${i.name}</span>`;
-    }).join('');
+  const modal = document.createElement('dialog');
+  modal.id = 'skill-modal';
+  modal.innerHTML = '<img alt=""><div class="modal-bar"><span></span><button type="button">Cerrar ✕</button></div><ul></ul>';
+  document.body.appendChild(modal);
+  modal.querySelector('button').onclick = () => modal.close();
+  modal.addEventListener('click', e => { if (e.target === modal) modal.close(); });
 
-    return `
-      <div class="stack-category open">
-        <div class="stack-header" onclick="this.parentElement.classList.toggle('open')">
-          <span class="cat-title">${cat.category}</span>
-          <i data-lucide="chevron-down" class="cat-icon"></i>
-        </div>
-        <div class="stack-content">
-          <div class="stack-items">
-            ${itemsHtml}
-          </div>
-        </div>
-      </div>`;
-  }).join('');
-  
-  lucide.createIcons();
+  stack.forEach(cat => {
+    const card = document.createElement('button');
+    card.type = 'button';
+    card.className = 'skill-card';
+    card.innerHTML = `<img src="${cat.image}" alt="" loading="lazy"><span class="skill-card-text"><strong>${cat.category}</strong><small>${cat.items.length} competencias · ver detalle</small></span>`;
+    card.onclick = () => {
+      modal.querySelector('img').src = cat.image;
+      modal.querySelector('span').textContent = cat.category;
+      modal.querySelector('ul').innerHTML = cat.items.map(i => `<li>${i.name}</li>`).join('');
+      modal.showModal();
+    };
+    track.appendChild(card);
+  });
+
+  const cards = [...track.children];
+  let current = 0;
+  const go = i => {
+    current = (i + cards.length) % cards.length;
+    const c = cards[current];
+    track.scrollTo({ left: c.offsetLeft - (track.clientWidth - c.offsetWidth) / 2, behavior: 'smooth' });
+  };
+  const nav = document.createElement('div');
+  nav.className = 'carousel-nav';
+  nav.innerHTML = '<button type="button" aria-label="Anterior">‹</button><div class="dots"></div><button type="button" aria-label="Siguiente">›</button>';
+  const [prev, next] = nav.querySelectorAll(':scope > button');
+  prev.onclick = () => go(current - 1);
+  next.onclick = () => go(current + 1);
+  const dots = stack.map((cat, i) => {
+    const d = document.createElement('button');
+    d.type = 'button';
+    d.className = 'dot';
+    d.setAttribute('aria-label', cat.category);
+    d.onclick = () => go(i);
+    nav.querySelector('.dots').appendChild(d);
+    return d;
+  });
+  track.after(nav);
+
+  // destaca la tarjeta que queda en el centro
+  const mark = () => {
+    const mid = track.scrollLeft + track.clientWidth / 2;
+    const dist = c => Math.abs(c.offsetLeft + c.offsetWidth / 2 - mid);
+    current = cards.reduce((best, c, i) => dist(c) < dist(cards[best]) ? i : best, 0);
+    cards.forEach((c, i) => c.classList.toggle('active', i === current));
+    dots.forEach((d, i) => d.classList.toggle('active', i === current));
+  };
+  track.addEventListener('scroll', mark, { passive: true });
+  requestAnimationFrame(mark);
 }
 
 function renderAbout(p, experience) {
@@ -407,7 +439,7 @@ function initActiveNav() {
 }
 // ── CARRUSELES ────────────────────────────────────────────────
 function initSliders() {
-  ['projects-grid', 'stack-container', 'methodology-grid'].forEach(id => {
+  ['projects-grid', 'methodology-grid'].forEach(id => {
     const track = document.getElementById(id);
     if (!track) return;
     track.classList.add('slider');
