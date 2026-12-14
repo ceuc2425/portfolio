@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CV Profesional — Carlos Urzola</title>
   <link rel="stylesheet" href="css/styles.css" />
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
   <style>
     body { 
       font-family: Arial, Helvetica, sans-serif; 
@@ -127,13 +126,23 @@
         grid-template-columns: 1fr;
       }
     }
+      .cv-skills-grid { display: block !important; }
+    .cv-skill-cat { margin-bottom: 8px; }
+      @page { size: A4; margin: 14mm; }
+    @media print {
+      .nav-v2, .btn-download-pdf { display: none !important; }
+      body { background: #fff !important; margin: 0; padding: 0; }
+      .cv-container { box-shadow: none !important; margin: 0 !important; padding: 0 !important; max-width: none !important; width: auto !important; }
+      .cv-exp-item, .cv-edu-item, .cv-skill-cat { break-inside: avoid; }
+      .cv-section-title { break-after: avoid; }
+    }
   </style>
 </head>
 <body>
   <div class="nav-v2">
     <a href="index.html" class="btn-back">← Volver al Portfolio</a>
   </div>
-  <button class="btn-download-pdf" onclick="downloadPDF()">↓ Exportar PDF ATS</button>
+  <a class="btn-download-pdf" href="Carlos_Urzola_CV_2026.pdf" download="CV_Carlos_Urzola_2026.pdf" style="text-decoration:none">↓ Descargar CV (PDF)</a>
 
   <div class="cv-container" id="cv-content">
     <div class="cv-header">
@@ -155,6 +164,11 @@
     <div class="cv-section">
       <div class="cv-section-title">Experiencia Laboral</div>
       <div id="v2-experience"></div>
+    </div>
+
+    <div class="cv-section">
+      <div class="cv-section-title">Proyectos propios (en construcción)</div>
+      <div id="v2-projects" class="cv-exp-desc"></div>
     </div>
 
     <div class="cv-section">

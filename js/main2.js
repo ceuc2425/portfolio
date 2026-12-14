@@ -56,7 +56,7 @@ async function initV2() {
 
     document.getElementById('v2-education-main').innerHTML = mainEdu.map(e => `
       <div class="cv-edu-item">
-        <div class="cv-edu-main">${e.title} - ${e.institution}</div>
+        <div class="cv-edu-main">${[e.title, e.institution].filter(Boolean).join(' - ')}</div>
         <div class="cv-edu-sub">${e.year} ${e.current ? '(En curso)' : ''}</div>
       </div>
     `).join('');
@@ -75,6 +75,10 @@ async function initV2() {
       </div>
     `).join('');
 
+    document.getElementById('v2-projects').innerHTML = data.projects.map(pr => `
+      <div class="cv-skill-cat"><strong>${pr.title}:</strong> ${pr.summary.replace(' Vídeo con datos de prueba.', '')}</div>
+    `).join('');
+
     document.getElementById('v2-skills').innerHTML = data.stack.map(cat => `
       <div class="cv-skill-cat">
         <strong>${cat.category}:</strong> ${cat.items.map(i => i.name).join(', ')}
@@ -86,21 +90,5 @@ async function initV2() {
   }
 }
 
-async function downloadPDF() {
-  const element = document.getElementById('cv-content');
-  const opt = {
-    margin: [10, 10, 10, 10],
-    filename: 'Carlos_Urzola_ATS_CV.pdf',
-    image: { type: 'jpeg', quality: 0.98 },
-    html2canvas: { scale: 2, useCORS: true, logging: false },
-    jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }
-  };
-
-  try {
-    await html2pdf().set(opt).from(element).save();
-  } catch (err) {
-    console.error('PDF Error:', err);
-  }
-}
 
 initV2();
