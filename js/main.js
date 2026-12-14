@@ -87,9 +87,8 @@ function renderHero(p) {
       <p class="hero-title">${p.title_es}</p>
        <p class="hero-desc">${p.bio_es}</p>
        <div class="hero-cta">
-        <a href="cv.html" class="btn-primary" style="text-decoration: none;">Ver CV</a>
-        <a class="btn-version cv-download-btn" href="Carlos_Urzola_CV_2026.pdf" download="CV_Carlos_Urzola_2026.pdf" style="text-decoration: none; display: inline-flex; align-items: center;">↓ Descargar CV</a>
-        <a class="btn-outline" href="#portfolio">Ver proyectos →</a>
+        <a class="btn-primary" href="#portfolio" style="text-decoration: none;">Ver proyectos →</a>
+        <a class="btn-outline" href="cv.html" style="text-decoration: none;">Ver CV Vitae</a>
       </div>
       <div class="hero-stats">
       ${stats}

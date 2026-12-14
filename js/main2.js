@@ -24,7 +24,8 @@ async function initV2() {
       <a href="mailto:${p.email}">${p.email}</a> | 
       <span>${p.phone}</span> | 
       <span>${p.location}</span> | 
-      <a href="https://${p.linkedin}" target="_blank">${p.linkedin}</a>
+      <a href="https://${p.linkedin}" target="_blank">${p.linkedin}</a> | 
+      <a href="${p.web}">carlos-urzola.netlify.app</a>
     `;
 
     document.getElementById('v2-personal').innerHTML = p.cv_extra.map(t => `<div>${t}</div>`).join('');
