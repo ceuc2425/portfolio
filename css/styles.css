@@ -805,4 +805,9 @@ body.v2-mode .hero-name span {
 @media print{.whatsapp-btn{display:none}}
 footer{padding-bottom:6rem!important}
 .hero-profile-container{display:flex;flex-direction:column;align-items:center}
-#hero .hero-cv{display:flex;justify-content:center;margin-top:-1.5rem;position:relative;z-index:2;text-decoration:none;min-width:240px;text-align:center}
+#hero .hero-cv{display:flex;justify-content:center;width:min(420px,100%);margin-top:1rem;padding:1rem;border-radius:14px;background:#1e3a8a;color:#fff;border:1px solid #2f4fa8;text-decoration:none}
+#hero .hero-cv:hover{background:#1b3275;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.hero-photo{-webkit-mask-image:none!important;mask-image:none!important}
+.stat-link{text-decoration:none;color:inherit;transition:border-color .4s,translate .4s}
+.stat-link:hover{translate:0 -3px;border-color:#60a5fa}
+.stat-link .stat-label{color:#93c5fd}

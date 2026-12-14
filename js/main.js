@@ -39,7 +39,7 @@ fetch('data/data.json')
     console.log('Data loaded successfully');
     
     // 1. Render all sections first
-    safeRender(renderHero, data.profile);
+    safeRender(renderHero, data.profile, data.projects.length);
     safeRender(renderStack, data.stack);
     safeRender(renderAbout, data.profile, data.experience);
     safeRender(renderPortfolio, data.projects);
@@ -70,7 +70,7 @@ fetch('data/data.json')
   });
 
 // ── HERO ──────────────────────────────────────────────────────
-function renderHero(p) {
+function renderHero(p, totalProjects) {
   const stats = p.stats.map(s => `
     <div class="stat-card">
       <div class="stat-num">${s.num}</div>
@@ -87,10 +87,13 @@ function renderHero(p) {
       <p class="hero-title">${p.title_es}</p>
        <p class="hero-desc">${p.bio_es}</p>
        <div class="hero-cta">
-        <a class="btn-outline" href="#portfolio" style="text-decoration: none;">Ver proyectos →</a>
-      </div>
+              </div>
       <div class="hero-stats">
       ${stats}
+      <a class="stat-card stat-link" href="#portfolio">
+        <div class="stat-num">${totalProjects}</div>
+        <div class="stat-label">proyectos →</div>
+      </a>
       ${p.available_for_internship ? `
       <div class="available-badge">
         <div class="label">🎓 Prácticas DAM</div>
