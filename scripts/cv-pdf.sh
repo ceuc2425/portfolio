@@ -3,9 +3,12 @@
 # Ejecutar después de cambiar los datos y subir los PDF junto con el cambio.
 cd "$(dirname "$0")/.." || exit 1
 tmp=$(mktemp -d)
-for lang in es en; do
-  [ "$lang" = en ] && out=Carlos_Urzola_CV_2026_EN.pdf || out=Carlos_Urzola_CV_2026.pdf
-  google-chrome --headless=new --user-data-dir="$tmp/$lang" --allow-file-access-from-files --no-pdf-header-footer \
-    --virtual-time-budget=10000 --print-to-pdf="$PWD/$out" "file://$PWD/index2.html?lang=$lang"
-done
+render() { # página, idioma, archivo de salida
+  google-chrome --headless=new --user-data-dir="$tmp/$3" --allow-file-access-from-files --no-pdf-header-footer \
+    --virtual-time-budget=10000 --print-to-pdf="$PWD/$3" "file://$PWD/$1?lang=$2"
+}
+render index2.html es Carlos_Urzola_CV_2026.pdf
+render index2.html en Carlos_Urzola_CV_2026_EN.pdf
+render cv.html es Carlos_Urzola_CV_2026_diseno.pdf
+render cv.html en Carlos_Urzola_CV_2026_design_EN.pdf
 rm -rf "$tmp"

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carlos Urzola — CV</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font: 9.2pt/1.45 'Manrope', 'Liberation Sans', Arial, sans-serif; color: #27272a; background: #52525b; }
+  .sheet { position: relative; width: 210mm; min-height: 594mm; margin: 0 auto; background: linear-gradient(90deg, #18181b 68mm, #fff 68mm); }
+  aside { position: absolute; left: 0; width: 68mm; padding: 11mm 7mm; color: #e4e4e7; font-size: 8.4pt; }
+  #side1 { top: 0; }
+  #side2 { top: 312mm; padding-top: 0; }
+  aside img { display: block; width: 42mm; height: 42mm; border-radius: 50%; object-fit: cover; object-position: top; margin: 0 auto 7mm; border: 1.2mm solid #2563eb; }
+  aside h2 { font-size: 9.4pt; color: #60a5fa; text-transform: uppercase; letter-spacing: .08em; border-bottom: 1px solid #3f3f46; padding-bottom: 1mm; margin: 5mm 0 2.5mm; }
+  aside h2:first-child { margin-top: 0; }
+  aside p { margin-bottom: 1.6mm; overflow-wrap: anywhere; }
+  aside b { display: block; color: #fff; }
+  table { width: 100%; border-collapse: collapse; }
+  main { display: block; margin-left: 68mm; padding: 0 9mm; }
+  .space { height: 11mm; }
+  h1 { font-size: 27pt; line-height: 1.1; color: #18181b; }
+  .role { color: #2563eb; font-weight: 700; font-size: 10.5pt; margin: 2mm 0 5mm; }
+  main h2 { font-size: 11pt; text-transform: uppercase; letter-spacing: .06em; border-bottom: 2px solid #2563eb; padding-bottom: 1mm; margin: 5mm 0 3mm; break-after: avoid; }
+  .item { margin-bottom: 3.2mm; break-inside: avoid; }
+  .head { display: flex; justify-content: space-between; gap: 3mm; font-weight: 700; font-size: 9.8pt; }
+  .head span:last-child { white-space: nowrap; color: #2563eb; font-size: 8.6pt; }
+  .sub { color: #71717a; font-size: 8.6pt; margin-bottom: .6mm; }
+  .lang-toggle { display: none; }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <aside id="side1"></aside>
+  <aside id="side2"></aside>
+  <table>
+    <thead><tr><td><div class="space"></div></td></tr></thead>
+    <tbody><tr><td><main id="main"></main></td></tr></tbody>
+    <tfoot><tr><td><div class="space"></div></td></tr></tfoot>
+  </table>
+</div>
+<script src="js/i18n.js"></script>
+<script src="js/cv.js"></script>
+</body>
+</html>

@@ -53,12 +53,6 @@ function localizeTree(root) {
   root.childNodes.forEach(localizeTree);
 }
 
-function localizeLinks() {
-  document.querySelectorAll('a[href^="Carlos_Urzola_CV_2026"]').forEach(a => {
-    a.setAttribute('href', lang === 'en' ? 'Carlos_Urzola_CV_2026_EN.pdf' : 'Carlos_Urzola_CV_2026.pdf');
-    a.setAttribute('download', lang === 'en' ? 'Carlos_Urzola_Resume_2026.pdf' : 'CV_Carlos_Urzola_2026.pdf');
-  });
-}
 
 // traduce la página, vigila lo que se crea después y pone el botón de idioma
 async function translatePage() {
@@ -72,7 +66,6 @@ async function translatePage() {
     b.textContent = lang === 'en' ? 'ES' : 'EN';
     b.setAttribute('aria-label', lang === 'en' ? 'Ver en español' : 'View in English');
     localizeTree(document.body);
-    localizeLinks();
   };
   b.onclick = () => {
     lang = lang === 'en' ? 'es' : 'en';
