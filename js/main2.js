@@ -18,8 +18,6 @@ async function initV2() {
       !(techKeywords.some(kw => e.title.toLowerCase().includes(kw)) || techKeywords.some(kw => e.institution.toLowerCase().includes(kw)))
     );
 
-    await translateData(data);
-
     document.getElementById('v2-name').innerText = p.name;
     document.getElementById('v2-title').innerText = p.title_es;
     document.getElementById('v2-contact').innerHTML = `
@@ -31,9 +29,9 @@ async function initV2() {
 
     document.getElementById('v2-personal').innerHTML = `
       <div><strong>Residencia/Permiso:</strong> ${p.personal_info.residence_permit || '---'}</div>
-      <div><strong>Idiomas:</strong> ${p.personal_info.languages.map(l => `${l.lang} (${l.level})`).join(', ')}</div>
-      <div><strong>Carnet/Coche:</strong> ${p.personal_info.license || '---'} ${p.personal_info.car ? '/ ' + p.personal_info.car : ''}</div>
-      <div><strong>Disponibilidad:</strong> Viajes: ${p.personal_info.travel_available || '---'}, Traslado: ${p.personal_info.relocation_available || '---'}</div>
+      <div><strong>Idiomas:</strong> ${p.personal_info.languages.map(l => `<span>${l.lang}</span> (<span>${l.level}</span>)`).join(', ')}</div>
+      <div><strong>Carnet/Coche:</strong> ${p.personal_info.license || '---'} ${p.personal_info.car ? `/ <span>${p.personal_info.car}</span>` : ''}</div>
+      <div><strong>Disponibilidad:</strong> <span>Viajes:</span> <span>${p.personal_info.travel_available || '---'}</span>, <span>Traslado:</span> <span>${p.personal_info.relocation_available || '---'}</span></div>
     `;
 
     document.getElementById('v2-profile').innerHTML = `
@@ -83,7 +81,7 @@ async function initV2() {
 
     document.getElementById('v2-skills').innerHTML = data.stack.map(cat => `
       <div class="cv-skill-cat">
-        <strong>${cat.category}:</strong> ${cat.items.map(i => i.name).join(', ')}
+        <strong>${cat.category}:</strong> ${cat.items.map(i => `<span>${i.name}</span>`).join(', ')}
       </div>
     `).join('');
 

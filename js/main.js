@@ -35,7 +35,6 @@ fetch('data/data.json')
     if (!r.ok) throw new Error('Network response was not ok');
     return r.json();
   })
-  .then(translateData)
   .then(data => {
     console.log('Data loaded successfully');
     
