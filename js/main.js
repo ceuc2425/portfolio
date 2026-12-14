@@ -121,7 +121,7 @@ function renderStack(stack) {
     }).join('');
 
     return `
-      <div class="stack-category">
+      <div class="stack-category open">
         <div class="stack-header" onclick="this.parentElement.classList.toggle('open')">
           <span class="cat-title">${cat.category}</span>
           <i data-lucide="chevron-down" class="cat-icon"></i>
@@ -280,7 +280,7 @@ function renderPortfolio(projects) {
             ${p.doc    ? `<a href="${p.doc}"    target="_blank" title="Docs"><i data-lucide="file-text"></i></a>` : ''}
           </div>
         </div>
-        ${p.media ? `<video class="project-media" src="${p.media}" autoplay muted loop playsinline></video>` : ''}
+        ${p.media ? `<video class="project-media" src="${p.media}" autoplay muted loop playsinline preload="metadata" aria-label="Demostración de ${p.title}"></video>` : ''}
         <div class="project-title">${p.title}</div>
         ${p.summary ? `<div class="project-detail"><div class="detail-text">${p.summary}</div></div>` : ''}
         

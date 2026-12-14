@@ -1,14 +1,14 @@
 {
   "profile": {
     "name": "Carlos Urzola",
-    "title_es": "Consultor Funcional & Technical Product Manager · Arquitectura de Software",
-    "title_en": "Functional Consultant & Technical Product Manager · Software Architecture",
+    "title_es": "Gestión TI y Consultoría · Arquitectura de Software · Cloud, IA y Seguridad",
+    "title_en": "IT Management & Consulting · Software Architecture · Cloud, AI & Security",
     "email": "carlosxcrew@gmail.com",
     "phone": "+34 631-613-983",
     "web": "https://carlos-urzola.netlify.app/",
     "linkedin": "linkedin.com/in/carlos-urzola-eu",
     "location": "Alicante, España · Disponible remoto",
-    "bio_es": "Más de 10 años de experiencia en consultoría funcional, análisis de requisitos y gestión de producto en sectores como inmobiliaria, nómina, ERP y hostelería, en Colombia y España. Actualmente oriento mi carrera hacia el Product Management técnico: traducir necesidades reales de negocio en requisitos y arquitecturas de software concretas.",
+    "bio_es": "Más de 10 años en consultoría funcional, análisis de procesos y soluciones tecnológicas en Colombia y España. Conecto las necesidades del negocio con la ejecución técnica: producto, arquitectura, infraestructura, seguridad e inteligencia artificial. Hoy estoy construyendo PiraroSoft.",
     "bio_es2": "Como proyecto personal, diseño y desarrollo PiraroSoft, una plataforma de gestión donde aplico principios de arquitectura como multi-tenancy, idempotencia y una metodología de desarrollo por fases. Uso herramientas de IA para acelerar la implementación, pero las decisiones de arquitectura y de producto las tomo yo.",
     "bio_es3": "Mi objetivo es que la tecnología esté al servicio del negocio: entender bien el problema antes de diseñar la solución, y construir pensando en la calidad y la escalabilidad reales del producto.",
     "philosophy": "Antes de escribir código, entiendo el negocio y diseño la arquitectura. La IA es una herramienta que acelera la implementación, no un sustituto de las decisiones técnicas.",
@@ -52,112 +52,223 @@
 
   "stack": [
     {
-      "category": "Architecture & Product",
-      "color": "#818cf8",
+      "category": "Gestión, consultoría y producto",
+      "color": "#2563eb",
       "items": [
-        { "name": "Multi-tenant Systems", "learning": false },
-        { "name": "Idempotency & Performance", "learning": false },
-        { "name": "Atomic Development", "learning": false },
-        { "name": "Product Discovery", "learning": false },
-        { "name": "Roadmapping", "learning": false },
-        { "name": "Requirements Engineering", "learning": false },
-        { "name": "Stakeholder Management", "learning": false },
-        { "name": "Functional Analysis", "learning": false }
+        {
+          "name": "Gestión de personal",
+          "learning": false
+        },
+        {
+          "name": "Consultoría funcional",
+          "learning": false
+        },
+        {
+          "name": "Análisis de requisitos",
+          "learning": false
+        },
+        {
+          "name": "Interlocución con clientes y áreas",
+          "learning": false
+        },
+        {
+          "name": "Roadmaps y planificación",
+          "learning": false
+        },
+        {
+          "name": "Descubrimiento de producto",
+          "learning": false
+        },
+        {
+          "name": "Procesos de nómina, ERP y CRM",
+          "learning": false
+        }
       ]
     },
     {
-      "category": "Backend",
-      "color": "#34d399",
+      "category": "Cloud, infraestructura y DevOps",
+      "color": "#2563eb",
       "items": [
-        { "name": "Java", "learning": false },
-        { "name": "Node.js", "learning": false },
-        { "name": "C#", "learning": false },
-        { "name": "PHP", "learning": false },
-        { "name": "Python", "learning": true },
-        { "name": "Dart", "learning": false },
-        { "name": "Redis", "learning": false }
+        {
+          "name": "VPS Linux",
+          "learning": false
+        },
+        {
+          "name": "Nginx y proxy inverso",
+          "learning": false
+        },
+        {
+          "name": "DNS y SSL/TLS",
+          "learning": false
+        },
+        {
+          "name": "Docker y Docker Compose",
+          "learning": false
+        },
+        {
+          "name": "Copias de seguridad",
+          "learning": false
+        },
+        {
+          "name": "Git y GitHub",
+          "learning": false
+        },
+        {
+          "name": "Linux y Bash",
+          "learning": false
+        }
       ]
     },
     {
-      "category": "Frameworks & ORMs",
-      "color": "#34d399",
+      "category": "Inteligencia artificial",
+      "color": "#2563eb",
       "items": [
-        { "name": "Spring Boot", "learning": false },
-        { "name": "Hibernate", "learning": false },
-        { "name": "Prisma", "learning": false },
-        { "name": "Express", "learning": false },
-        { "name": "Maven", "learning": false },
-        { "name": "Flyway", "learning": false }
+        {
+          "name": "Integración de modelos de IA",
+          "learning": false
+        },
+        {
+          "name": "Motor de IA reutilizable",
+          "learning": false
+        },
+        {
+          "name": "Servidores MCP",
+          "learning": false
+        },
+        {
+          "name": "Búsqueda en lenguaje natural",
+          "learning": false
+        },
+        {
+          "name": "Desarrollo asistido por IA",
+          "learning": false
+        }
       ]
     },
     {
-      "category": "Databases",
-      "color": "#34d399",
+      "category": "Seguridad y normas",
+      "color": "#2563eb",
       "items": [
-        { "name": "PostgreSQL", "learning": false },
-        { "name": "MySQL", "learning": false },
-        { "name": "SQL Server", "learning": false },
-        { "name": "MongoDB", "learning": false },
-        { "name": "Supabase", "learning": false }
+        {
+          "name": "Autenticación OAuth y PKCE",
+          "learning": false
+        },
+        {
+          "name": "Control de acceso por roles",
+          "learning": false
+        },
+        {
+          "name": "Aislamiento multi-tenant",
+          "learning": false
+        },
+        {
+          "name": "Protección de claves y secretos",
+          "learning": false
+        },
+        {
+          "name": "Documentación bajo norma ISO",
+          "learning": false
+        }
       ]
     },
     {
-      "category": "Frontend",
-      "color": "#38bdf8",
+      "category": "Arquitectura y datos",
+      "color": "#2563eb",
       "items": [
-        { "name": "Flutter", "learning": false },
-        { "name": "Riverpod", "learning": false },
-        { "name": "Dio", "learning": false },
-        { "name": "Vue 3", "learning": false },
-        { "name": "TypeScript", "learning": false },
-        { "name": "React", "learning": true },
-        { "name": "Tailwind CSS", "learning": false },
-        { "name": "JS Vanilla", "learning": false },
-        { "name": "Vite", "learning": false },
-        { "name": "HTML/CSS", "learning": false }
+        {
+          "name": "Sistemas multi-tenant",
+          "learning": false
+        },
+        {
+          "name": "Idempotencia y concurrencia",
+          "learning": false
+        },
+        {
+          "name": "APIs REST",
+          "learning": false
+        },
+        {
+          "name": "WebSockets",
+          "learning": false
+        },
+        {
+          "name": "PostgreSQL",
+          "learning": false
+        },
+        {
+          "name": "MySQL",
+          "learning": false
+        },
+        {
+          "name": "SQL Server",
+          "learning": false
+        },
+        {
+          "name": "MongoDB",
+          "learning": false
+        },
+        {
+          "name": "Redis",
+          "learning": false
+        }
       ]
     },
     {
-      "category": "Communication & Protocols",
-      "color": "#38bdf8",
+      "category": "Desarrollo",
+      "color": "#2563eb",
       "items": [
-        { "name": "REST", "learning": false },
-        { "name": "GraphQL", "learning": false },
-        { "name": "gRPC", "learning": false },
-        { "name": "WebSockets", "learning": false },
-        { "name": "Apache Kafka", "learning": false }
-      ]
-    },
-    {
-      "category": "DevOps & Infra",
-      "color": "#a78bfa",
-      "items": [
-        { "name": "Cloud Ops: VPS Linux, Nginx, SSL, DNS", "learning": false },
-        { "name": "Docker", "learning": false },
-        { "name": "DB Backups", "learning": false },
-        { "name": "Git / GitHub", "learning": false },
-        { "name": "Linux / Bash", "learning": false }
-      ]
-    },
-    {
-      "category": "Toolstack",
-      "color": "#f9a8d4",
-      "items": [
-        { "name": "Visual Studio", "learning": false },
-        { "name": "VS Code", "learning": false },
-        { "name": "IntelliJ IDEA", "learning": false },
-        { "name": "Unity", "learning": false },
-        { "name": "Bruno", "learning": false },
-        { "name": "Postman", "learning": false },
-        { "name": "Draw.io", "learning": false },
-        { "name": "Notion", "learning": false },
-        { "name": "Jira", "learning": false },
-        { "name": "IA aplicada al desarrollo (asistentes de código)", "learning": false }
+        {
+          "name": "Java y Spring Boot",
+          "learning": false
+        },
+        {
+          "name": "Node.js y TypeScript",
+          "learning": false
+        },
+        {
+          "name": "Flutter y Dart",
+          "learning": false
+        },
+        {
+          "name": "C#",
+          "learning": false
+        },
+        {
+          "name": "PHP",
+          "learning": false
+        },
+        {
+          "name": "Vue y React",
+          "learning": false
+        },
+        {
+          "name": "Python",
+          "learning": false
+        }
       ]
     }
   ],
 
   "experience": [
+    {
+      "id": "pirarosoft",
+      "company": "PiraroSoft",
+      "sector_es": "Proyecto propio · Software SaaS",
+      "sector_en": "Own project · SaaS",
+      "role_es": "Fundador y desarrollador",
+      "role_en": "Founder & Developer",
+      "period": "Actualidad",
+      "duration_es": "en curso",
+      "duration_en": "ongoing",
+      "desc_es": "Construcción de PiraroSoft: producto, arquitectura, infraestructura y desarrollo.",
+      "desc_en": "Building PiraroSoft: product, architecture, infrastructure and development.",
+      "tags": [
+        "SaaS",
+        "Arquitectura",
+        "Cloud",
+        "IA"
+      ]
+    },
     {
       "id": "viva-spain",
       "company": "Viva Spain",
@@ -170,7 +281,13 @@
       "duration_en": "38 months",
       "desc_es": "Diseño y desarrollo del CRM interno de la empresa. Gestión de contratos, alquileres y presupuestos de reforma, además de captación y cierre de ventas.",
       "desc_en": "Designed and developed the company's internal CRM. Managed contracts, rentals and renovation budgets, alongside sales prospecting and closing.",
-      "tags": ["CRM", "Node.js", "MySQL", "MongoDB", "Gestión de Ventas"]
+      "tags": [
+        "CRM",
+        "Node.js",
+        "MySQL",
+        "MongoDB",
+        "Gestión de Ventas"
+      ]
     },
     {
       "id": "solmar",
@@ -184,7 +301,12 @@
       "duration_en": "12 months",
       "desc_es": "Gestión de la web y el CRM, imagen corporativa, captación de propiedades y trámites de preventa y postventa.",
       "desc_en": "Managed the website and CRM, corporate image, property acquisition, and pre/post-sale procedures.",
-      "tags": ["CRM", "Marketing", "Diseño Gráfico", "Gestión BD"]
+      "tags": [
+        "CRM",
+        "Marketing",
+        "Diseño Gráfico",
+        "Gestión BD"
+      ]
     },
     {
       "id": "nexo",
@@ -198,7 +320,11 @@
       "duration_en": "3 months",
       "desc_es": "Mantenimiento web y CRM, y exportación de datos XML a portales inmobiliarios.",
       "desc_en": "Website and CRM maintenance, and XML data export to real estate portals.",
-      "tags": ["CRM", "XML", "Gestión BD"]
+      "tags": [
+        "CRM",
+        "XML",
+        "Gestión BD"
+      ]
     },
     {
       "id": "masian",
@@ -212,7 +338,12 @@
       "duration_en": "12 months",
       "desc_es": "Desarrollo de webs estáticas y dinámicas, gestión de WordPress, marketing digital y posicionamiento SEO.",
       "desc_en": "Development of static and dynamic websites, WordPress management, digital marketing, and SEO.",
-      "tags": ["HTML5", "CSS3", "WordPress", "SEO"]
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "WordPress",
+        "SEO"
+      ]
     },
     {
       "id": "dinamics",
@@ -226,7 +357,12 @@
       "duration_en": "6 months",
       "desc_es": "Implementación y soporte del software de nómina. Levantamiento de requerimientos y visitas a clientes.",
       "desc_en": "Payroll software implementation and support. Requirements gathering and client visits.",
-      "tags": ["MS Dynamics", "C#", "ERP", "Nómina"]
+      "tags": [
+        "MS Dynamics",
+        "C#",
+        "ERP",
+        "Nómina"
+      ]
     },
     {
       "id": "cenet",
@@ -240,7 +376,13 @@
       "duration_en": "6 months",
       "desc_es": "Gestión de bases de datos SQL/MySQL, documentación bajo norma ISO, diseño UX/UI y análisis funcional de facturación electrónica y nómina, dando soporte a más de 20.000 empleados.",
       "desc_en": "SQL/MySQL database management, ISO-standard documentation, UX/UI design, and functional analysis of e-invoicing and payroll, supporting 20,000+ employees.",
-      "tags": ["SQL", "MySQL", "UX/UI", "UML", "ISO"]
+      "tags": [
+        "SQL",
+        "MySQL",
+        "UX/UI",
+        "UML",
+        "ISO"
+      ]
     },
     {
       "id": "systems",
@@ -254,7 +396,11 @@
       "duration_en": "12 months",
       "desc_es": "Soporte del software de nómina, implementación en clientes y detección de bugs, dando soporte a más de 1.000 empleados.",
       "desc_en": "Payroll software support, client implementation, and bug detection, supporting 1,000+ employees.",
-      "tags": ["SQL", "Soporte Técnico", "Nómina"]
+      "tags": [
+        "SQL",
+        "Soporte Técnico",
+        "Nómina"
+      ]
     },
     {
       "id": "pizza1969",
@@ -268,7 +414,11 @@
       "duration_en": "6 months",
       "desc_es": "Selección y contratación de personal, gestión de nómina por centros de costo y redacción del reglamento interno.",
       "desc_en": "Personnel selection and hiring, cost-center payroll management, and drafting internal regulations.",
-      "tags": ["RRHH", "Nómina", "Gestión de Personal"]
+      "tags": [
+        "RRHH",
+        "Nómina",
+        "Gestión de Personal"
+      ]
     },
     {
       "id": "efectividad",
@@ -282,7 +432,11 @@
       "duration_en": "3 months",
       "desc_es": "Nómina y parafiscales para empresas de más de 1.500 empleados, gestionando impuestos y retenciones.",
       "desc_en": "Payroll and parafiscal management for companies with 1,500+ employees, handling taxes and withholdings.",
-      "tags": ["Nómina", "Parafiscales", "Gestión BD"]
+      "tags": [
+        "Nómina",
+        "Parafiscales",
+        "Gestión BD"
+      ]
     }
   ],
 
@@ -302,7 +456,7 @@
       "github": "",
       "demo": "",
       "doc": "",
-      "media": "",
+      "media": "media/pirarosoft.mp4",
       "icon": "building-2",
       "icon_bg": "rgba(37,99,235,0.12)"
     },
@@ -320,7 +474,7 @@
       "github": "",
       "demo": "",
       "doc": "",
-      "media": "",
+      "media": "media/adx.mp4",
       "icon": "globe",
       "icon_bg": "rgba(37,99,235,0.12)"
     },
@@ -386,7 +540,7 @@
     {
       "year": 2023,
       "title": "CFGS DAM — Desarrollo de Aplicaciones Multiplataforma",
-      "institution": "I.E.S. (Nombre del Centro)",
+      "institution": "",
       "level": "CFGS",
       "current": false,
       "modules": "Java · Spring Boot · Flutter · Dart · PostgreSQL · SQL Server · MongoDB · JavaScript · Node.js · Android Studio · Figma · Diseño de Interfaces · Acceso a Datos · Programación Multimedia · C# · Python · Unity"

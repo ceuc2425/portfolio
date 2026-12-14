@@ -735,3 +735,6 @@ body.v2-mode .hero-name span {
     .section-title{animation:armarSube linear both;animation-timeline:view();animation-range:entry 0% cover 25%}
   }
 }
+
+/* Competencias visibles en dos columnas */
+#stack .stack-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:1rem;align-items:start}
