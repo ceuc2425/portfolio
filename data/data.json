@@ -479,6 +479,24 @@
       "icon_bg": "rgba(37,99,235,0.12)"
     },
     {
+      "id": "admin",
+      "title": "Paneles de administración",
+      "summary": "Gestión interna de PiraroSoft y Digital ADX: cuentas, organizaciones, productos y roles. Vídeo con datos de prueba.",
+      "stack": [
+        "Flutter Web",
+        "Spring Boot",
+        "PostgreSQL"
+      ],
+      "my_role": "Desarrollador · Diseño de Arquitectura",
+      "status": "wip",
+      "github": "",
+      "demo": "",
+      "doc": "",
+      "media": "media/admin.mp4",
+      "icon": "layout-dashboard",
+      "icon_bg": "rgba(37,99,235,0.12)"
+    },
+    {
       "id": "plataforma",
       "title": "Plataforma de servicios",
       "summary": "Servicios compartidos por los productos: acceso, pagos, planes, comunicaciones, soporte e importación.",
@@ -493,7 +511,7 @@
       "github": "",
       "demo": "",
       "doc": "",
-      "media": "",
+      "media": "media/plataforma.mp4",
       "icon": "layers",
       "icon_bg": "rgba(37,99,235,0.12)"
     },
