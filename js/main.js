@@ -87,8 +87,7 @@ function renderHero(p) {
       <p class="hero-title">${p.title_es}</p>
        <p class="hero-desc">${p.bio_es}</p>
        <div class="hero-cta">
-        <a class="btn-primary" href="#portfolio" style="text-decoration: none;">Ver proyectos →</a>
-        <a class="btn-outline" href="cv.html" style="text-decoration: none;">Ver CV Vitae</a>
+        <a class="btn-outline" href="#portfolio" style="text-decoration: none;">Ver proyectos →</a>
       </div>
       <div class="hero-stats">
       ${stats}
@@ -105,6 +104,7 @@ function renderHero(p) {
         <div class="hero-photo">
           <img src="img/foto-perfil.jpg" alt="Carlos Urzola" id="profile-photo">
         </div>
+        <a class="btn-primary hero-cv" href="cv.html">Ver CV Vitae</a>
       </div>
     </div>`;
 }

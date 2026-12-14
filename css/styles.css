@@ -804,3 +804,5 @@ body.v2-mode .hero-name span {
 @media(max-width:600px){.whatsapp-btn{left:1rem;bottom:1.5rem;width:48px;padding:0;justify-content:center}.whatsapp-btn span{display:none}}
 @media print{.whatsapp-btn{display:none}}
 footer{padding-bottom:6rem!important}
+.hero-profile-container{display:flex;flex-direction:column;align-items:center}
+#hero .hero-cv{margin-top:-1.5rem;position:relative;z-index:2;text-decoration:none;min-width:240px;text-align:center}
