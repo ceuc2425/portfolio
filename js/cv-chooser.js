@@ -35,3 +35,12 @@ cvStyle.textContent = `
 #cv-modal a{flex:1;text-align:center;background:#2563eb;color:#fff;text-decoration:none;border-radius:8px;padding:.6rem;font-weight:700}
 #cv-modal button{width:100%;background:none;border:1px solid #d4d4d8;border-radius:8px;padding:.55rem;cursor:pointer;color:inherit}`;
 document.head.appendChild(cvStyle);
+
+// Estadísticas (GoatCounter, sin cookies): descargas de CV y clics en WhatsApp
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href$=".pdf"], a[href*="wa.me/"]');
+  if (!a || !window.goatcounter || !window.goatcounter.count) return;
+  const href = a.getAttribute('href');
+  const path = href.includes('wa.me/') ? 'clic-whatsapp' : 'descarga-' + href.split('/').pop();
+  window.goatcounter.count({ path, title: path, event: true });
+});
