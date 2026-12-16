@@ -39,7 +39,7 @@ document.head.appendChild(cvStyle);
 // Estadísticas (GoatCounter, sin cookies): descargas de CV y clics en WhatsApp
 document.addEventListener('click', e => {
   const a = e.target.closest('a[href$=".pdf"], a[href*="wa.me/"]');
-  if (!a || !window.goatcounter || !window.goatcounter.count) return;
+  if (!a || a.matches('.cv-download-btn') || !window.goatcounter || !window.goatcounter.count) return;
   const href = a.getAttribute('href');
   const path = href.includes('wa.me/') ? 'clic-whatsapp' : 'descarga-' + href.split('/').pop();
   window.goatcounter.count({ path, title: path, event: true });
