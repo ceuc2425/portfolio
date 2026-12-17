@@ -638,6 +638,25 @@
       "icon_bg": "rgba(37,99,235,0.12)"
     },
     {
+      "id": "vpn",
+      "title": "Piraro VPN",
+      "summary": "VPN por token: sitio web, panel de sesiones y app Android. Versión en pruebas, vídeo con datos de ejemplo.",
+      "stack": [
+        "WireGuard",
+        "Go",
+        "Spring Boot",
+        "Flutter"
+      ],
+      "my_role": "Desarrollador · Diseño de Arquitectura",
+      "status": "wip",
+      "github": "",
+      "demo": "",
+      "doc": "",
+      "media": "media/vpn.mp4",
+      "icon": "shield-check",
+      "icon_bg": "rgba(37,99,235,0.12)"
+    },
+    {
       "id": "wallet-platform",
       "title": "Wallet & Token Platform",
       "summary": "Créditos y saldos digitales, con foco en idempotencia y concurrencia.",
